@@ -869,7 +869,67 @@
                 </div>
             </div>
 
-            <!-- SUBSECTION 2: MINI-COURSES -->
+            <!-- SUBSECTION 2: TALKS (ALPHABETICAL BY SURNAME) -->
+            <div class="speaker-group">
+                <div class="speaker-group-header">
+                    <span class="speaker-group-badge">Talks</span>
+                    <h3 class="speaker-group-title font-serif">Talks</h3>
+                </div>
+                <div class="grid-speakers">
+                    <!-- Anwita BHOWMIK -->
+                    <div class="speaker-card">
+                        <div>
+                            <div class="speaker-head">
+                                <div class="speaker-avatar">AB</div>
+                                <div>
+                                    <div class="speaker-name">Anwita BHOWMIK</div>
+                                    <div class="speaker-affil">Affiliation TBA</div>
+                                </div>
+                            </div>
+                            <div class="speaker-talk-preview">
+                                “Spectral graph theory”
+                            </div>
+                        </div>
+                        <button class="btn-modal" onclick="openSpeaker('bhowmik')">View Abstract</button>
+                    </div>
+
+                    <!-- Xiaopeng ZHENG -->
+                    <div class="speaker-card">
+                        <div>
+                            <div class="speaker-head">
+                                <div class="speaker-avatar">XZ</div>
+                                <div>
+                                    <div class="speaker-name">Xiaopeng ZHENG</div>
+                                    <div class="speaker-affil">STU</div>
+                                </div>
+                            </div>
+                            <div class="speaker-talk-preview">
+                                “Homomorphic Matrix Multiplication Based on Polynomial Arithmetic and Galois Automorphisms”
+                            </div>
+                        </div>
+                        <button class="btn-modal" onclick="openSpeaker('zheng')">View Abstract</button>
+                    </div>
+
+                    <!-- Faith ZOTTOR -->
+                    <div class="speaker-card">
+                        <div>
+                            <div class="speaker-head">
+                                <div class="speaker-avatar">FZ</div>
+                                <div>
+                                    <div class="speaker-name">Faith Shadow ZOTTOR</div>
+                                    <div class="speaker-affil">GTIIT</div>
+                                </div>
+                            </div>
+                            <div class="speaker-talk-preview">
+                                “A <em>p</em>-adic (<em>p</em> &equiv; 3 (mod 4)) depth-5 supercongruence for Gaussian <em>p</em>-th power sums over a square”
+                            </div>
+                        </div>
+                        <button class="btn-modal" onclick="openSpeaker('zottor')">View Abstract</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SUBSECTION 3: MINI-COURSES (BELOW TALKS) -->
             <div class="speaker-group">
                 <div class="speaker-group-header">
                     <span class="speaker-group-badge">School</span>
@@ -912,11 +972,11 @@
                 </div>
             </div>
 
-            <!-- SUBSECTION 3: TALKS -->
+            <!-- SUBSECTION 4: POSTERS -->
             <div class="speaker-group">
                 <div class="speaker-group-header">
-                    <span class="speaker-group-badge">Talks</span>
-                    <h3 class="speaker-group-title font-serif">Talks</h3>
+                    <span class="speaker-group-badge">Posters</span>
+                    <h3 class="speaker-group-title font-serif">Posters</h3>
                 </div>
                 <div class="grid-speakers">
                     <!-- Josefina BARRIONUEVO -->
@@ -936,38 +996,40 @@
                         <button class="btn-modal" onclick="openSpeaker('barrionuevo')">View Abstract</button>
                     </div>
 
-                    <!-- Anwita BHOWMIK -->
+                    <!-- Paula CHIAPAROLI -->
                     <div class="speaker-card">
                         <div>
                             <div class="speaker-head">
-                                <div class="speaker-avatar">AB</div>
+                                <div class="speaker-avatar">PC</div>
                                 <div>
-                                    <div class="speaker-name">Anwita BHOWMIK</div>
-                                    <div class="speaker-affil">Invited Speaker</div>
+                                    <div class="speaker-name">Paula CHIAPAROLI</div>
+                                    <div class="speaker-affil">UNC</div>
                                 </div>
                             </div>
                             <div class="speaker-talk-preview">
-                                “Spectral graph theory”
+                                “Di-Cayley graphs”
                             </div>
                         </div>
-                        <button class="btn-modal" onclick="openSpeaker('bhowmik')">View Abstract</button>
+                        <button class="btn-modal" onclick="openSpeaker('chiaparoli')">View Abstract</button>
                     </div>
 
-                    <!-- Faith ZOTTOR -->
-                    <div class="speaker-card">
+                    <!-- Third Poster Slot (TBA) -->
+                    <div class="speaker-card" style="border-style: dashed; background: #F8FAFC;">
                         <div>
                             <div class="speaker-head">
-                                <div class="speaker-avatar">FZ</div>
+                                <div class="speaker-avatar" style="background: #E2E8F0; color: #64748B; border-color: #CBD5E1;">TBA</div>
                                 <div>
-                                    <div class="speaker-name">Faith ZOTTOR</div>
-                                    <div class="speaker-affil">GTIIT</div>
+                                    <div class="speaker-name" style="color: var(--text-muted);">Poster Presentation — To Be Announced (TBA)</div>
+                                    <div class="speaker-affil" style="color: #94A3B8;">Affiliation &amp; Title TBA</div>
                                 </div>
                             </div>
-                            <div class="speaker-talk-preview">
-                                “p-adic supercongruence of Gaussian power sums”
+                            <div class="speaker-talk-preview" style="color: #94A3B8;">
+                                Reserved slot for an additional poster contribution.
                             </div>
                         </div>
-                        <button class="btn-modal" onclick="openSpeaker('zottor')">View Abstract</button>
+                        <div style="font-size: 0.78rem; font-weight: 600; color: #94A3B8; text-align: center; padding: 0.55rem; border-radius: 0.75rem; border: 1px dashed #CBD5E1;">
+                            Details Forthcoming
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1015,8 +1077,8 @@
                     <div class="schedule-row">
                         <div class="time-badge">16:30 – 17:00</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Talk 1</span> p-adic supercongruence of Gaussian power sums</div>
-                            <div class="event-speaker">Faith ZOTTOR (GTIIT)</div>
+                            <div class="event-title"><span class="type-pill">Talk 1</span> A <em>p</em>-adic (<em>p</em> &equiv; 3 (mod 4)) depth-5 supercongruence for Gaussian <em>p</em>-th power sums over a square</div>
+                            <div class="event-speaker">Faith Shadow ZOTTOR (GTIIT) &bull; Joint work with Nikita Kalinin</div>
                         </div>
                     </div>
 
@@ -1048,6 +1110,25 @@
                         <div style="flex: 1;">
                             <div class="event-title"><span class="type-pill">Mini-Course 2 (Lecture 1)</span> An introduction to algebraic coding theory</div>
                             <div class="event-speaker">Ricardo PODESTÁ (GTIIT / UNC-CONICET)</div>
+                        </div>
+                    </div>
+
+                    <div class="block-header" style="background: var(--gold-100); color: var(--navy-900); border: 1px solid rgba(181, 148, 69, 0.4);">Evening Social Event — GTIIT Canteen (First Floor)</div>
+
+                    <div class="schedule-row" onclick="openJazzPosterModal()" style="cursor: pointer; background: linear-gradient(90deg, rgba(253, 248, 236, 0.7) 0%, rgba(255, 255, 255, 1) 100%); border-radius: 0.75rem; padding: 1rem 0.75rem; border: 1px solid rgba(181, 148, 69, 0.35); margin-top: 0.4rem; transition: all 0.2s;">
+                        <div class="time-badge" style="background: var(--navy-900); color: var(--gold-400); border-color: var(--navy-900);">20:30</div>
+                        <div style="flex: 1;">
+                            <div class="event-title" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem;">
+                                <span class="type-pill" style="background: var(--gold-500); color: var(--navy-950);">Social • Jazz</span>
+                                <span style="text-decoration: underline; text-decoration-color: var(--gold-500); text-underline-offset: 3px;">Jazz Night at the Canteen</span>
+                                <span style="font-size: 0.75rem; font-weight: 700; color: var(--gold-600); background: white; border: 1px solid rgba(181, 148, 69, 0.45); padding: 0.15rem 0.6rem; border-radius: 9999px; display: inline-flex; align-items: center; gap: 0.3rem;">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                                    View Concert Poster
+                                </span>
+                            </div>
+                            <div class="event-speaker" style="color: var(--navy-800); font-weight: 500;">
+                                <strong>The Three-Body Swing — Trío Technião</strong> (Luca Fanelli, Uri Onn, Gastón Sánchez Sarmiento) • GTIIT Canteen — First Floor (Open Jam Session)
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1082,8 +1163,8 @@
                     <div class="schedule-row">
                         <div class="time-badge">10:30 – 11:00</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Talk 2</span> Graphs associated to symplectic Lie algebras over finite fields</div>
-                            <div class="event-speaker">Josefina BARRIONUEVO (GTIIT / UNC)</div>
+                            <div class="event-title"><span class="type-pill">Talk 2</span> Homomorphic Matrix Multiplication Based on Polynomial Arithmetic and Galois Automorphisms</div>
+                            <div class="event-speaker">Xiaopeng ZHENG (STU)</div>
                         </div>
                     </div>
 
@@ -1389,22 +1470,30 @@
             },
             zottor: {
                 category: "Talk 1 • Friday, Dec 18 (16:30 – 17:00)",
-                name: "Faith ZOTTOR",
-                affil: "GTIIT",
-                title: "p-adic supercongruence of Gaussian power sums",
-                text: "Contributed research talk exploring p-adic arithmetic properties and supercongruences involving Gaussian power sums over finite fields."
+                name: "Faith Shadow ZOTTOR",
+                affil: "GTIIT • Joint work with Nikita Kalinin",
+                title: "A <em>p</em>-adic (<em>p</em> &equiv; 3 (mod 4)) depth-5 supercongruence for Gaussian <em>p</em>-th power sums over a square",
+                text: "For an odd prime <em>p</em>, define<br>" +
+                      "<div style='text-align: center; margin: 0.75rem 0; font-family: var(--font-serif); color: var(--navy-900); font-size: 0.98rem;'>" +
+                      "<em>G</em><sub><em>n</em></sub>(<em>p</em>) = &sum;<sub><em>a</em>=1</sub><sup><em>p</em>&minus;1</sup> &sum;<sub><em>b</em>=1</sub><sup><em>p</em>&minus;1</sup> (<em>a</em> + <em>bi</em>)<sup><em>n</em></sup> &isin; &#x2124;[<em>i</em>]." +
+                      "</div>" +
+                      "We study the <em>p</em>-adic valuation of these Gaussian power sums for <em>n</em> &le; <em>p</em> and <em>n</em> = <em>r</em>(<em>p</em> &minus; 1) and show that it is governed by the interaction of the fourfold symmetry of the square, ordinary power-sum congruences, and Bernoulli numbers.<br><br>" +
+                      "If <em>p</em> &equiv; 3 (mod 4) and <em>p</em> &ge; 7 then we prove an unexpectedly deep supercongruence<br>" +
+                      "<div style='text-align: center; margin: 0.75rem 0 0.25rem 0; font-family: var(--font-serif); color: var(--navy-900); font-size: 0.98rem;'>" +
+                      "<em>G</em><sub><em>p</em></sub>(<em>p</em>) &equiv; &minus;<span style='display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.84em; line-height: 1.1; margin: 0 0.2rem;'><span style='border-bottom: 1px solid currentColor; padding: 0 0.2rem;'><em>p</em><sup>5</sup></span><span style='padding: 0 0.2rem;'>12</span></span>(<em>p</em> &minus; 1)<sup>2</sup>(<em>p</em> &minus; 2)(1 &minus; <em>i</em>)<em>B</em><sub><em>p</em>&minus;3</sub> (mod <em>p</em><sup>6</sup>)." +
+                      "</div>"
             },
-            barrionuevo: {
+            zheng: {
                 category: "Talk 2 • Saturday, Dec 19 (10:30 – 11:00)",
-                name: "Josefina BARRIONUEVO",
-                affil: "GTIIT / UNC",
-                title: "Graphs associated to symplectic Lie algebras over finite fields",
-                text: "Research talk investigating combinatorial and spectral properties of graphs constructed from symplectic Lie algebras over finite fields."
+                name: "Xiaopeng ZHENG",
+                affil: "STU",
+                title: "Homomorphic Matrix Multiplication Based on Polynomial Arithmetic and Galois Automorphisms",
+                text: "We present a method for homomorphic matrix multiplication based on polynomial arithmetic and Galois automorphisms. Let <em>m</em> = <em>m</em><sub>1</sub><em>m</em><sub>2</sub><em>m</em><sub>3</sub>, where the three factors are pairwise coprime. We first construct polynomial encodings of matrices in the cyclotomic number field <em>K</em> = &#x211A;[<em>x</em>]/(&Phi;<sub><em>m</em></sub>(<em>x</em>)). We use a basis and its trace-dual basis to encode the shared index in the two input matrices, respectively. Multiplying the two encodings in <em>K</em> and taking the relative trace to the subfield &#x211A;(&zeta;<sub><em>m</em><sub>1</sub><em>m</em><sub>3</sub></sub>) yields an encoding of the matrix product.<br><br>For a prime <em>p</em> that does not divide <em>m</em>, we apply this construction in the BGV homomorphic encryption scheme with plaintext ring &#x1D53D;<sub><em>p</em></sub>[<em>x</em>]/(&Phi;<sub><em>m</em></sub>(<em>x</em>)). We evaluate the relative trace using Galois automorphisms and additions. For input matrices of sizes <em>r</em> &times; <em>s</em> and <em>s</em> &times; <em>t</em> satisfying <em>r</em> &le; &phi;(<em>m</em><sub>1</sub>), <em>s</em> &le; &phi;(<em>m</em><sub>2</sub>), and <em>t</em> &le; &phi;(<em>m</em><sub>3</sub>), the method uses one ciphertext&ndash;ciphertext multiplication and at most 2 log<sub>2</sub> &phi;(<em>m</em><sub>2</sub>) homomorphic automorphisms."
             },
             bhowmik: {
                 category: "Talk 3 • Saturday, Dec 19 (16:00 – 16:30)",
                 name: "Anwita BHOWMIK",
-                affil: "Invited Speaker",
+                affil: "Affiliation TBA",
                 title: "Spectral graph theory",
                 text: "Research talk covering eigenvalue techniques, graph spectra, and structural properties of algebraic graphs."
             },
@@ -1421,6 +1510,20 @@
                 affil: "GTIIT / UNC-CONICET",
                 title: "An introduction to algebraic coding theory",
                 text: "Foundational three-lecture mini-course introducing linear codes, dual codes, weight enumerators, cyclic codes, and classical families over finite fields."
+            },
+            barrionuevo: {
+                category: "Poster Presentation • FFAWS'26",
+                name: "Josefina BARRIONUEVO",
+                affil: "GTIIT / UNC",
+                title: "Graphs associated to symplectic Lie algebras over finite fields",
+                text: "Poster presentation investigating combinatorial and spectral properties of graphs constructed from symplectic Lie algebras over finite fields."
+            },
+            chiaparoli: {
+                category: "Poster Presentation • FFAWS'26",
+                name: "Paula CHIAPAROLI",
+                affil: "UNC",
+                title: "Di-Cayley graphs",
+                text: "Poster presentation exploring structural and algebraic properties of di-Cayley graphs. Full abstract forthcoming."
             }
         };
 
@@ -1498,6 +1601,38 @@
                     <span style="font-size: 0.85rem;">Upload your JPG/PNG files into the repository to display full-resolution photos here.</span>
                 </div>
                 <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.55;">${caption}</p>
+            `;
+            document.getElementById('speakerModal').style.display = 'flex';
+        }
+
+        // Jazz Night Concert Poster Lightbox Modal
+        function openJazzPosterModal() {
+            document.getElementById('modalContent').innerHTML = `
+                <div style="font-size: 0.75rem; font-weight: 700; color: var(--gold-600); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.3rem;">Friday, December 18, 2026 • 20:30</div>
+                <h3 style="font-size: 1.35rem; color: var(--navy-900); font-weight: 800; margin-bottom: 0.85rem;">Jazz Night at the Canteen</h3>
+                <div style="border-radius: 1rem; overflow: hidden; border: 1px solid var(--border-light); background: var(--navy-950); margin-bottom: 1rem; max-height: 62vh; display: flex; align-items: center; justify-content: center;">
+                    <img src="jazz-night-poster.jpg" alt="The Three-Body Swing — Trío Technião Concert Poster" style="width: 100%; max-height: 62vh; object-fit: contain; display: block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <div style="display: none; width: 100%; padding: 1.75rem 1.5rem; background: linear-gradient(165deg, #0B1D3A 0%, #13294B 60%, #1E3A6D 100%); color: #FDF8EC; text-align: center;">
+                        <div style="font-size: 0.75rem; font-style: italic; color: #D4AF37; margin-bottom: 0.4rem;">A new three-pointed star has appeared in the GTIIT firmament!</div>
+                        <div style="font-size: 1.45rem; font-weight: 900; letter-spacing: 0.02em; color: #FBBF24; line-height: 1.15;">THE THREE-BODY SWING</div>
+                        <div style="font-family: var(--font-serif); font-style: italic; font-size: 1.65rem; font-weight: 700; color: #FFFFFF; margin: 0.25rem 0;">Trío Technião</div>
+                        <div style="font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; color: #D4AF37; text-transform: uppercase; margin-bottom: 1rem;">Jazz, Bossa Nova &amp; Beyond</div>
+                        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; background: rgba(255,255,255,0.08); border: 1px solid rgba(212,175,55,0.35); border-radius: 0.75rem; padding: 0.75rem 0.5rem; font-size: 0.8rem; margin-bottom: 1rem;">
+                            <div><strong style="color: #FFFFFF; display: block;">Luca Fanelli</strong><span style="color: #D4AF37; font-size: 0.74rem;">Piano</span></div>
+                            <div style="border-left: 1px solid rgba(255,255,255,0.15); border-right: 1px solid rgba(255,255,255,0.15);"><strong style="color: #FFFFFF; display: block;">Uri Onn</strong><span style="color: #D4AF37; font-size: 0.74rem;">Trumpet</span></div>
+                            <div><strong style="color: #FFFFFF; display: block;">Gastón Sánchez Sarmiento</strong><span style="color: #D4AF37; font-size: 0.74rem;">Bass</span></div>
+                        </div>
+                        <div style="font-size: 0.85rem; font-weight: 800; color: #FBBF24;">FRIDAY, DECEMBER 18, 2026 — 8:30 PM</div>
+                        <div style="font-size: 0.8rem; color: #E2E8F0; margin-top: 0.2rem;">GTIIT Canteen — First Floor</div>
+                        <div style="font-size: 0.76rem; color: #CBD5E1; margin-top: 0.65rem; font-style: italic;">Concert followed by an OPEN JAM SESSION • Bring your own instrument!</div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;">
+                    <span style="font-size: 0.82rem; color: var(--text-muted);">Concert followed by an Open Jam Session • GTIIT Canteen (1st Floor)</span>
+                    <a href="jazz-night-poster.jpg" target="_blank" rel="noopener noreferrer" class="btn-modal" style="width: auto; padding: 0.55rem 1rem;">
+                        Open Full Poster Image ↗
+                    </a>
+                </div>
             `;
             document.getElementById('speakerModal').style.display = 'flex';
         }
