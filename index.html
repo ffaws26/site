@@ -11,8 +11,8 @@
             --navy-900: #0d2342;
             --navy-800: #13294B;
             --navy-700: #1E3A6D;
-            --gold-600: #876A32;
-            --gold-500: #9c7c3e;
+            --gold-600: #8c7344;
+            --gold-500: #b89650;
             --gold-400: #D4AF37;
             --gold-100: #FDF8EC;
             --bg-light: #F9FAFB;
@@ -89,9 +89,9 @@
         }
         .hero-badge {
             display: inline-flex; align-items: center; gap: 0.5rem;
-            background: rgba(156, 124, 62, 0.18); border: 1px solid rgba(212, 175, 55, 0.45);
-            color: var(--gold-400); padding: 0.4rem 1.2rem; border-radius: 9999px;
-            font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1.25rem;
+            background: rgba(184, 150, 80, 0.18); border: 1px solid rgba(212, 175, 55, 0.45);
+            color: var(--gold-400); padding: 0.45rem 1.25rem; border-radius: 9999px;
+            font-size: 0.85rem; font-weight: 600; letter-spacing: 0.03em; margin-bottom: 1.25rem;
         }
         .hero h1 { font-size: clamp(2.8rem, 6vw, 5.25rem); font-weight: 900; letter-spacing: -0.03em; margin-bottom: 0.65rem; }
         .hero h2 { font-size: clamp(1.25rem, 3vw, 2.2rem); font-weight: 400; color: #E2E8F0; max-width: 850px; margin: 0 auto 1.25rem auto; }
@@ -106,8 +106,8 @@
             box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
             display: flex; align-items: center; justify-content: center; overflow: hidden;
         }
-        .emblem-container img {
-            width: 100%; height: 100%; object-fit: contain; border-radius: 1rem; display: block;
+        .emblem-container svg {
+            width: 100%; height: 100%; display: block;
         }
 
         /* GTIIT Logo + Motto Strip below Hero Buttons */
@@ -135,7 +135,8 @@
             align-items: center;
             justify-content: center;
         }
-        .gtiit-seal-wrapper img {
+        .gtiit-seal-wrapper img,
+        .gtiit-seal-wrapper svg {
             width: 100%;
             height: 100%;
             object-fit: contain;
@@ -160,7 +161,7 @@
 
         /* Section Layouts */
         section { padding: 5rem 0; }
-        .section-tag { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold-500); }
+        .section-tag { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold-600); }
         .section-title { font-size: 2.2rem; font-weight: 700; color: var(--navy-900); margin-top: 0.25rem; }
 
         /* Grid Cards (Scope) */
@@ -204,12 +205,12 @@
         .speaker-avatar {
             width: 3.1rem; height: 3.1rem; border-radius: 0.85rem;
             background: var(--navy-900); color: var(--gold-400);
-            border: 1px solid rgba(156, 124, 62, 0.4);
+            border: 1px solid rgba(184, 150, 80, 0.4);
             font-family: var(--font-serif); font-weight: 700; font-size: 1.05rem;
             display: flex; align-items: center; justify-content: center; flex-shrink: 0;
         }
         .speaker-name { font-size: 1.08rem; font-weight: 700; color: var(--navy-900); }
-        .speaker-affil { font-size: 0.82rem; font-weight: 600; color: var(--gold-500); }
+        .speaker-affil { font-size: 0.82rem; font-weight: 600; color: var(--gold-600); }
         .speaker-coauthor { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.15rem; }
         .speaker-talk-preview {
             margin-top: 0.85rem; padding-top: 0.75rem; border-top: 1px solid var(--border-light);
@@ -241,7 +242,7 @@
             display: inline-block;
             padding: 0.85rem 1.75rem; border-radius: 1rem; border: 1px solid var(--border-light);
             background: white; color: var(--navy-900); font-weight: 700; font-size: 0.95rem;
-            cursor: pointer; transition: all 0.2s; min-width: 220px; text-align: center;
+            cursor: pointer; transition: all 0.2s; min-width: 240px; text-align: center;
             user-select: none;
         }
         .tab-btn:hover { border-color: var(--gold-500); }
@@ -301,7 +302,7 @@
         .event-speaker { font-size: 0.84rem; color: var(--text-muted); margin-top: 0.2rem; }
         .break-banner {
             display: flex; justify-content: space-between; align-items: center;
-            background: var(--gold-100); border: 1px solid rgba(156, 124, 62, 0.4);
+            background: var(--gold-100); border: 1px solid rgba(184, 150, 80, 0.45);
             color: var(--gold-600); font-weight: 700; font-size: 0.88rem;
             padding: 0.65rem 1.1rem; border-radius: 0.75rem; margin: 0.75rem 0;
         }
@@ -317,7 +318,7 @@
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            padding: 0.72rem 1.35rem;
+            padding: 0.75rem 1.4rem;
             border-radius: 0.75rem;
             background: white;
             color: var(--navy-900);
@@ -337,21 +338,22 @@
         /* Registration Callout Card */
         .reg-callout-card {
             max-width: 780px;
-            margin: 0 auto;
-            background: rgba(255, 255, 255, 0.05);
+            margin: 0 auto 3.5rem auto;
+            background: var(--navy-900);
+            color: white;
             border: 1px solid rgba(212, 175, 55, 0.35);
             border-radius: 1.5rem;
             padding: 2.5rem 2rem;
             text-align: center;
-            box-shadow: 0 18px 40px -10px rgba(0, 0, 0, 0.35);
+            box-shadow: 0 18px 40px -10px rgba(13, 35, 66, 0.25);
         }
         .reg-highlights {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 1.25rem;
+            gap: 1rem;
             margin: 1.5rem 0 2rem 0;
-            font-size: 0.88rem;
+            font-size: 0.86rem;
             color: #E2E8F0;
         }
         .reg-highlight-item {
@@ -361,15 +363,24 @@
             background: rgba(255, 255, 255, 0.06);
             padding: 0.45rem 0.95rem;
             border-radius: 9999px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.12);
         }
 
         /* Venue Room Badge & Map Links */
         .room-highlight {
             display: inline-flex; align-items: center; gap: 0.45rem;
-            background: var(--gold-100); border: 1px solid rgba(156, 124, 62, 0.45);
+            background: var(--gold-100); border: 1px solid rgba(184, 150, 80, 0.45);
             color: var(--navy-900); font-weight: 700; font-size: 0.92rem;
             padding: 0.4rem 0.9rem; border-radius: 0.65rem; margin-bottom: 0.85rem;
+        }
+        .hospitality-note {
+            background: #F8FAFC;
+            border-left: 3px solid var(--gold-500);
+            padding: 0.75rem 1rem;
+            border-radius: 0 0.65rem 0.65rem 0;
+            font-size: 0.86rem;
+            color: var(--text-main);
+            margin-top: 1rem;
         }
         .map-links-row {
             display: flex; flex-wrap: wrap; gap: 0.65rem; margin: 1.1rem 0 1.25rem 0;
@@ -422,15 +433,15 @@
                 <div style="width: 2.45rem; height: 2.45rem; background: var(--navy-800); border: 1px solid rgba(212, 175, 55, 0.45); border-radius: 0.65rem; padding: 0.28rem;">
                     <!-- Custom Deer + Petersen Graph SVG Icon -->
                     <svg viewBox="0 0 120 120" fill="none" style="width: 100%; height: 100%;">
-                        <path d="M46 68 C 28 60, 20 42, 26 22" stroke="#9c7c3e" stroke-width="2.2" stroke-linecap="round"/>
-                        <path d="M74 68 C 92 60, 100 42, 94 22" stroke="#9c7c3e" stroke-width="2.2" stroke-linecap="round"/>
-                        <polygon points="60,12 96,38 82,80 38,80 24,38" stroke="#9c7c3e" stroke-width="2.6" fill="none"/>
+                        <path d="M46 68 C 28 60, 20 42, 26 22" stroke="#b89650" stroke-width="2.2" stroke-linecap="round"/>
+                        <path d="M74 68 C 92 60, 100 42, 94 22" stroke="#b89650" stroke-width="2.2" stroke-linecap="round"/>
+                        <polygon points="60,12 96,38 82,80 38,80 24,38" stroke="#b89650" stroke-width="2.6" fill="none"/>
                         <polygon points="60,30 74,70 36,46 84,46 46,70" stroke="#FFFFFF" stroke-width="2.2" fill="none"/>
-                        <line x1="60" y1="12" x2="60" y2="30" stroke="#9c7c3e" stroke-width="2.2"/>
-                        <line x1="96" y1="38" x2="84" y2="46" stroke="#9c7c3e" stroke-width="2.2"/>
-                        <line x1="82" y1="80" x2="74" y2="70" stroke="#9c7c3e" stroke-width="2.2"/>
-                        <line x1="38" y1="80" x2="46" y2="70" stroke="#9c7c3e" stroke-width="2.2"/>
-                        <line x1="24" y1="38" x2="36" y2="46" stroke="#9c7c3e" stroke-width="2.2"/>
+                        <line x1="60" y1="12" x2="60" y2="30" stroke="#b89650" stroke-width="2.2"/>
+                        <line x1="96" y1="38" x2="84" y2="46" stroke="#b89650" stroke-width="2.2"/>
+                        <line x1="82" y1="80" x2="74" y2="70" stroke="#b89650" stroke-width="2.2"/>
+                        <line x1="38" y1="80" x2="46" y2="70" stroke="#b89650" stroke-width="2.2"/>
+                        <line x1="24" y1="38" x2="36" y2="46" stroke="#b89650" stroke-width="2.2"/>
                         <path d="M48 84 L 60 79 L 72 84 L 68 102 L 60 113 L 52 102 Z" fill="#0d2342" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
                         <circle cx="60" cy="12" r="3.8" fill="#D4AF37"/>
                         <circle cx="96" cy="38" r="3.8" fill="#D4AF37"/>
@@ -453,7 +464,7 @@
                 <li><a href="#about" onclick="closeMenu()">About</a></li>
                 <li><a href="#speakers" onclick="closeMenu()">Speakers</a></li>
                 <li><a href="#schedule" onclick="closeMenu()">Schedule</a></li>
-                <li><a href="#venue" onclick="closeMenu()">Venue</a></li>
+                <li><a href="#venue" onclick="closeMenu()">Venue &amp; Info</a></li>
                 <li>
                     <a href="https://forms.cloud.microsoft/r/yCUDs06L5k?origin=lprLink" target="_blank" rel="noopener noreferrer" class="btn-register" onclick="closeMenu()">
                         Register
@@ -467,25 +478,24 @@
     <!-- ==================== HERO SECTION ==================== -->
     <section class="hero">
         <div class="container">
-            <!-- Centered FFAWS'26 Petersen-Graph Deer Emblem (Optional ffaws26-logo.png + Clean Inline SVG Fallback) -->
-            <div class="emblem-container">
-                <img src="ffaws26-logo.png" alt="FFAWS'26 Emblem" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-                <svg viewBox="0 0 220 220" fill="none" style="width: 100%; height: 100%; display: none;">
+            <!-- Inline SVG Geometric Deer-with-Petersen-Graph Emblem -->
+            <div class="emblem-container" aria-label="FFAWS'26 Petersen Graph Deer Emblem">
+                <svg viewBox="0 0 220 220" fill="none">
                     <!-- Antlers framing graph -->
-                    <path d="M88 135 C 52 120, 35 85, 48 45" stroke="#9c7c3e" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M88 135 C 52 120, 35 85, 48 45" stroke="#b89650" stroke-width="2.5" stroke-linecap="round"/>
                     <path d="M72 118 C 46 108, 36 88, 36 68" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
-                    <path d="M132 135 C 168 120, 185 85, 172 45" stroke="#9c7c3e" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M132 135 C 168 120, 185 85, 172 45" stroke="#b89650" stroke-width="2.5" stroke-linecap="round"/>
                     <path d="M148 118 C 174 108, 184 88, 184 68" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
 
                     <!-- Outer 5-Pentagon -->
-                    <polygon points="110,22 162,60 142,120 78,120 58,60" stroke="#9c7c3e" stroke-width="2.2" fill="rgba(156, 124, 62, 0.1)"/>
+                    <polygon points="110,22 162,60 142,120 78,120 58,60" stroke="#b89650" stroke-width="2.2" fill="rgba(184, 150, 80, 0.1)"/>
                     
                     <!-- Inner Spokes -->
-                    <line x1="110" y1="22" x2="110" y2="48" stroke="#9c7c3e" stroke-width="1.8"/>
-                    <line x1="162" y1="60" x2="136" y2="67" stroke="#9c7c3e" stroke-width="1.8"/>
-                    <line x1="142" y1="120" x2="126" y2="98" stroke="#9c7c3e" stroke-width="1.8"/>
-                    <line x1="78" y1="120" x2="94" y2="98" stroke="#9c7c3e" stroke-width="1.8"/>
-                    <line x1="58" y1="60" x2="84" y2="67" stroke="#9c7c3e" stroke-width="1.8"/>
+                    <line x1="110" y1="22" x2="110" y2="48" stroke="#b89650" stroke-width="1.8"/>
+                    <line x1="162" y1="60" x2="136" y2="67" stroke="#b89650" stroke-width="1.8"/>
+                    <line x1="142" y1="120" x2="126" y2="98" stroke="#b89650" stroke-width="1.8"/>
+                    <line x1="78" y1="120" x2="94" y2="98" stroke="#b89650" stroke-width="1.8"/>
+                    <line x1="58" y1="60" x2="84" y2="67" stroke="#b89650" stroke-width="1.8"/>
 
                     <!-- Inner Star -->
                     <polygon points="110,48 126,98 84,67 136,67 94,98" stroke="#FFFFFF" stroke-width="2" fill="none"/>
@@ -496,21 +506,21 @@
                     <circle cx="142" cy="120" r="4.5" fill="#D4AF37"/>
                     <circle cx="78" cy="120" r="4.5" fill="#D4AF37"/>
                     <circle cx="58" cy="60" r="4.5" fill="#D4AF37"/>
-                    <circle cx="110" cy="48" r="3.8" fill="#9c7c3e"/>
-                    <circle cx="136" cy="67" r="3.8" fill="#9c7c3e"/>
-                    <circle cx="126" cy="98" r="3.8" fill="#9c7c3e"/>
-                    <circle cx="94" cy="98" r="3.8" fill="#9c7c3e"/>
-                    <circle cx="84" cy="67" r="3.8" fill="#9c7c3e"/>
+                    <circle cx="110" cy="48" r="3.8" fill="#b89650"/>
+                    <circle cx="136" cy="67" r="3.8" fill="#b89650"/>
+                    <circle cx="126" cy="98" r="3.8" fill="#b89650"/>
+                    <circle cx="94" cy="98" r="3.8" fill="#b89650"/>
+                    <circle cx="84" cy="67" r="3.8" fill="#b89650"/>
 
                     <!-- Geometric Fawn/Deer Head -->
                     <path d="M91 142 L 110 135 L 129 142 L 123 174 L 110 194 L 97 174 Z" fill="#0d2342" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
-                    <polygon points="105,184 115,184 110,192" fill="#9c7c3e"/>
+                    <polygon points="105,184 115,184 110,192" fill="#b89650"/>
                 </svg>
             </div>
 
-            <!-- Subtitle Badge -->
+            <!-- Event Metadata Badge -->
             <div class="hero-badge">
-                December 18–19, 2026 | Room E2-211, South Campus, GTIIT
+                December 18–19, 2026 &bull; GTIIT South Campus, Room E2-211, Shantou, China
             </div>
 
             <!-- Main Title & Full Title -->
@@ -519,7 +529,7 @@
 
             <!-- Short Description -->
             <p class="hero-desc">
-                An academic workshop and school at Guangdong Technion – Israel Institute of Technology (GTIIT), Shantou, China, bringing together researchers and students in finite fields, algebraic coding theory, cryptography, spectral graph theory, combinatorics, and algebraic geometry.
+                An academic workshop and school hosted at Guangdong Technion – Israel Institute of Technology (GTIIT), bringing together researchers, postdoctoral fellows, and students to explore finite fields, algebraic coding theory, cryptography, spectral graph theory, combinatorics, and algebraic geometry.
             </p>
 
             <!-- Action Buttons Side-by-Side -->
@@ -528,13 +538,12 @@
                     Register for Event
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
                 </a>
-                <a href="#schedule" class="btn-outline-hero">View Program</a>
+                <a href="#schedule" class="btn-outline-hero">View Schedule</a>
             </div>
 
-            <!-- Official GTIIT Circular Crest Logo & "Dream it, Do it!" Motto Directly Below Action Buttons -->
+            <!-- Official GTIIT Circular Crest Logo & "Dream it, Do it!" Motto -->
             <div class="hero-institutional-strip">
                 <div class="gtiit-seal-wrapper" title="Guangdong Technion – Israel Institute of Technology">
-                    <!-- Uses gtiit-logo.png from repository root if uploaded; falls back cleanly to crisp inline SVG crest -->
                     <img src="gtiit-logo.png" alt="GTIIT Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                     <svg viewBox="0 0 240 240" style="width: 100%; height: 100%; display: none;" xmlns="http://www.w3.org/2000/svg">
                         <defs>
@@ -542,8 +551,8 @@
                             <path id="gtiitBottomArc" d="M 36,134 A 86,86 0 0,0 204,134" />
                         </defs>
                         <circle cx="120" cy="120" r="116" fill="#FFFFFF" />
-                        <circle cx="120" cy="120" r="112" fill="none" stroke="#9c7c3e" stroke-width="5.5" />
-                        <circle cx="120" cy="120" r="106" fill="none" stroke="#9c7c3e" stroke-width="1" opacity="0.45" />
+                        <circle cx="120" cy="120" r="112" fill="none" stroke="#8c7344" stroke-width="5.5" />
+                        <circle cx="120" cy="120" r="106" fill="none" stroke="#8c7344" stroke-width="1" opacity="0.45" />
                         <text fill="#0d2342" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="16.2" letter-spacing="1.1">
                             <textPath href="#gtiitTopArc" startOffset="41%" text-anchor="middle">GUANGDONG TECHNION</textPath>
                         </text>
@@ -553,8 +562,8 @@
                         <text fill="#0d2342" font-family="PingFang SC, Microsoft YaHei, SimHei, sans-serif" font-weight="700" font-size="14.5" letter-spacing="2.2">
                             <textPath href="#gtiitBottomArc" startOffset="50%" text-anchor="middle">广东以色列理工学院</textPath>
                         </text>
-                        <polygon points="48,176 50,181 55,181 51,184 52,189 48,186 44,189 45,184 41,181 46,181" fill="#9c7c3e" />
-                        <polygon points="192,176 194,181 199,181 195,184 196,189 192,186 188,189 189,184 185,181 190,181" fill="#9c7c3e" />
+                        <polygon points="48,176 50,181 55,181 51,184 52,189 48,186 44,189 45,184 41,181 46,181" fill="#8c7344" />
+                        <polygon points="192,176 194,181 199,181 195,184 196,189 192,186 188,189 189,184 185,181 190,181" fill="#8c7344" />
                         <text x="68" y="109" fill="#0d2342" font-family="system-ui, sans-serif" font-weight="800" font-size="22" text-anchor="middle">20</text>
                         <text x="172" y="109" fill="#0d2342" font-family="system-ui, sans-serif" font-weight="800" font-size="22" text-anchor="middle">15</text>
                         <path d="M 92,76 C 92,62 106,58 118,62 C 128,65 138,63 144,58 C 141,68 131,73 120,71 C 109,69 101,71 100,77 Z" fill="none" stroke="#0d2342" stroke-width="4" stroke-linejoin="round" />
@@ -567,17 +576,17 @@
                         <line x1="91" y1="136" x2="84" y2="139" stroke="#0d2342" stroke-width="4" />
                         <line x1="97" y1="147" x2="91" y2="152" stroke="#0d2342" stroke-width="4" />
                         <line x1="106" y1="154" x2="103" y2="161" stroke="#0d2342" stroke-width="4" />
-                        <path d="M 142,118 C 145,106 156,102 166,105 C 160,111 154,113 149,115 C 158,116 167,113 172,108 C 169,118 161,123 152,123 C 161,126 168,133 166,144 C 160,138 153,134 146,134 Z" fill="#9c7c3e" />
+                        <path d="M 142,118 C 145,106 156,102 166,105 C 160,111 154,113 149,115 C 158,116 167,113 172,108 C 169,118 161,123 152,123 C 161,126 168,133 166,144 C 160,138 153,134 146,134 Z" fill="#8c7344" />
                         <g transform="translate(141, 152)">
-                            <path d="M 0,-22 C 6,-14 6,-6 0,-3 C -6,-6 -6,-14 0,-22 Z" fill="#C0392B" stroke="#9c7c3e" stroke-width="1.5" />
-                            <circle cx="0" cy="-16" r="4.5" fill="#C0392B" stroke="#9c7c3e" stroke-width="1.5" />
-                            <circle cx="15" cy="-5" r="4.5" fill="#C0392B" stroke="#9c7c3e" stroke-width="1.5" />
+                            <path d="M 0,-22 C 6,-14 6,-6 0,-3 C -6,-6 -6,-14 0,-22 Z" fill="#C0392B" stroke="#8c7344" stroke-width="1.5" />
+                            <circle cx="0" cy="-16" r="4.5" fill="#C0392B" stroke="#8c7344" stroke-width="1.5" />
+                            <circle cx="15" cy="-5" r="4.5" fill="#C0392B" stroke="#8c7344" stroke-width="1.5" />
                             <line x1="0" y1="0" x2="13" y2="-4" stroke="#C0392B" stroke-width="3.5" />
-                            <circle cx="10" cy="13" r="4.5" fill="#C0392B" stroke="#9c7c3e" stroke-width="1.5" />
+                            <circle cx="10" cy="13" r="4.5" fill="#C0392B" stroke="#8c7344" stroke-width="1.5" />
                             <line x1="0" y1="0" x2="8" y2="11" stroke="#C0392B" stroke-width="3.5" />
-                            <circle cx="-10" cy="13" r="4.5" fill="#C0392B" stroke="#9c7c3e" stroke-width="1.5" />
+                            <circle cx="-10" cy="13" r="4.5" fill="#C0392B" stroke="#8c7344" stroke-width="1.5" />
                             <line x1="0" y1="0" x2="-8" y2="11" stroke="#C0392B" stroke-width="3.5" />
-                            <circle cx="-15" cy="-5" r="4.5" fill="#C0392B" stroke="#9c7c3e" stroke-width="1.5" />
+                            <circle cx="-15" cy="-5" r="4.5" fill="#C0392B" stroke="#8c7344" stroke-width="1.5" />
                             <line x1="0" y1="0" x2="-13" y2="-4" stroke="#C0392B" stroke-width="3.5" />
                         </g>
                     </svg>
@@ -597,7 +606,7 @@
             <h2 class="section-title font-serif">Bridging Algebra, Graphs &amp; Applications</h2>
             <div class="gold-divider"></div>
             <p style="max-width: 780px; margin: 0 auto; color: var(--text-muted); font-size: 1.05rem;">
-                <strong>FFAWS'26</strong> is hosted at Room E2-211, South Campus of Guangdong Technion–Israel Institute of Technology (GTIIT) in Shantou. The workshop &amp; school brings together researchers, postdocs, and students to explore finite fields and their applications—including algebraic coding theory, cryptography, spectral graph theory, combinatorics, and algebraic geometry—through plenary lectures, contributed talks, poster presentations, and mini-courses.
+                <strong>FFAWS'26</strong> takes place in Room E2-211, South Campus of Guangdong Technion – Israel Institute of Technology (GTIIT) in Shantou. The workshop &amp; school brings together researchers, postdocs, and students to explore finite fields and their applications—including algebraic coding theory, cryptography, spectral graph theory, combinatorics, and algebraic geometry—through plenary lectures, contributed talks, poster presentations, and foundational mini-courses.
             </p>
 
             <div class="grid-4">
@@ -642,7 +651,7 @@
             <span class="section-tag">Scientific Program</span>
             <h2 class="section-title font-serif">Speakers, Mini-Courses &amp; Posters</h2>
             <div class="gold-divider"></div>
-            <p style="color: var(--text-muted);">Organized by Plenary Lecturers, Talks, Mini-Courses, and Posters. Click any card for abstract or syllabus details.</p>
+            <p style="color: var(--text-muted);">Organized by Plenary Lecturers, Talks, Mini-Courses, and Posters. Click any card button to view abstracts or syllabus details.</p>
 
             <!-- SUBSECTION 1: PLENARY LECTURERS -->
             <div class="speaker-group">
@@ -675,11 +684,11 @@
                                 <div class="speaker-avatar">SG</div>
                                 <div>
                                     <div class="speaker-name">Sergey GORYAINOV</div>
-                                    <div class="speaker-affil">Hebei Normal University (HNU)</div>
+                                    <div class="speaker-affil">Hebei Normal University</div>
                                 </div>
                             </div>
                             <div class="speaker-talk-preview">
-                                “Title &amp; Abstract TBA”
+                                “Spectral graph theory and finite fields (TBA)”
                             </div>
                         </div>
                         <button class="btn-modal" onclick="openSpeaker('goryainov')">View Abstract</button>
@@ -696,7 +705,7 @@
                                 </div>
                             </div>
                             <div class="speaker-talk-preview">
-                                “Title &amp; Abstract TBA”
+                                “2-adic valuations and tropical/combinatorial geometry (TBA)”
                             </div>
                         </div>
                         <button class="btn-modal" onclick="openSpeaker('kalinin')">View Abstract</button>
@@ -753,11 +762,11 @@
                                 <div class="speaker-avatar">AB</div>
                                 <div>
                                     <div class="speaker-name">Anwita BHOWMIK</div>
-                                    <div class="speaker-affil">Online via Zoom</div>
+                                    <div class="speaker-affil">Remote via Zoom</div>
                                 </div>
                             </div>
                             <div class="speaker-talk-preview">
-                                “Title &amp; Abstract TBA”
+                                “Contributed Talk (TBA)”
                             </div>
                         </div>
                         <button class="btn-modal" onclick="openSpeaker('bhowmik')">View Abstract</button>
@@ -783,7 +792,7 @@
                                 </div>
                             </div>
                             <div class="speaker-talk-preview">
-                                <strong>Mini-Course 1:</strong> “Short Course on Finite Fields”
+                                <strong>Mini-Course I:</strong> “Finite Fields and Applications”
                             </div>
                         </div>
                         <button class="btn-modal" onclick="openSpeaker('garcia')">View Course Syllabus</button>
@@ -800,7 +809,7 @@
                                 </div>
                             </div>
                             <div class="speaker-talk-preview">
-                                <strong>Mini-Course 2:</strong> “Short Course on Finite Fields and Applications”
+                                <strong>Mini-Course II:</strong> “Algebraic Coding Theory over Finite Fields”
                             </div>
                         </div>
                         <button class="btn-modal" onclick="openSpeaker('podesta')">View Course Syllabus</button>
@@ -879,7 +888,7 @@
             <h2 class="section-title font-serif">Workshop &amp; School Schedule</h2>
             <div class="gold-divider"></div>
             <p style="color: var(--text-muted); max-width: 680px; margin: 0 auto;">
-                December 18–19, 2026 in <strong>Room E2-211, South Campus</strong> (GTIIT). Select a day below to view the timetable.
+                December 18–19, 2026 in <strong>Room E2-211, South Campus</strong> (GTIIT). Select a day below to inspect the timetable.
             </p>
 
             <!-- Pure CSS Radio Inputs for Instant, Zero-Dependency Tab Switching -->
@@ -888,98 +897,47 @@
 
             <div class="schedule-tabs">
                 <label for="radio-d1" class="tab-btn active" id="tab-d1" onclick="switchSchedule('d1')">
-                    Day 1
-                    <span>Friday, December 18, 2026</span>
+                    Friday, December 18, 2026
+                    <span>Starts 16:15 • Opening, Talk 1, Plenary 1, Mini-Courses &amp; Jazz</span>
                 </label>
                 <label for="radio-d2" class="tab-btn" id="tab-d2" onclick="switchSchedule('d2')">
-                    Day 2
-                    <span>Saturday, December 19, 2026</span>
+                    Saturday, December 19, 2026
+                    <span>Full Day • Mini-Courses, Talks 2–3, Plenaries 2–3 &amp; Posters</span>
                 </label>
             </div>
 
             <div class="schedule-box" id="schedule-content">
                 <!-- ==================== DAY 1 PANEL (VISIBLE BY DEFAULT) ==================== -->
                 <div class="schedule-day-panel" id="panel-d1">
-                    <div class="block-header">Morning Session — Opening &amp; Plenary Lectures (Room E2-211)</div>
+                    <div class="block-header">Friday Afternoon — Opening &amp; Scientific Talks (Room E2-211, South Campus)</div>
 
                     <div class="schedule-row">
-                        <div class="time-badge">08:30 – 09:00</div>
+                        <div class="time-badge">16:15 – 16:30</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Welcome</span> Registration &amp; Welcome Coffee</div>
-                            <div class="event-speaker">Room E2-211 Foyer, South Campus</div>
+                            <div class="event-title"><span class="type-pill">Opening</span> Opening &amp; Welcome Remarks</div>
+                            <div class="event-speaker">Prof. Eli Aljadeff &amp; Prof. Paulo Tirao (GTIIT)</div>
                         </div>
-                    </div>
-
-                    <div class="schedule-row">
-                        <div class="time-badge">09:00 – 09:15</div>
-                        <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Opening</span> Opening Remarks</div>
-                            <div class="event-speaker">Prof. Eli Aljadeff &amp; Prof. Paulo Tirao</div>
-                        </div>
-                    </div>
-
-                    <div class="schedule-row">
-                        <div class="time-badge">09:15 – 10:15</div>
-                        <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Plenary Lecture 1</span> True minimum distances on BCH codes and Goppa codes</div>
-                            <div class="event-speaker">Hao Chen (Jinan University)</div>
-                        </div>
-                    </div>
-
-                    <div class="break-banner">
-                        <span>Coffee Break</span>
-                        <span style="font-family: monospace;">10:15 – 10:45</span>
-                    </div>
-
-                    <div class="schedule-row">
-                        <div class="time-badge">10:45 – 11:45</div>
-                        <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Plenary Lecture 2</span> Title &amp; Abstract TBA</div>
-                            <div class="event-speaker">Sergey Goryainov (Hebei Normal University)</div>
-                        </div>
-                    </div>
-
-                    <div class="break-banner">
-                        <span>Lunch Break</span>
-                        <span style="font-family: monospace;">11:45 – 14:00</span>
-                    </div>
-
-                    <div class="block-header">Afternoon Session — Mini-Courses, Talk &amp; Posters (Room E2-211)</div>
-
-                    <div class="schedule-row">
-                        <div class="time-badge">14:00 – 15:00</div>
-                        <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Mini-Course 1 (Part I)</span> Short Course on Finite Fields</div>
-                            <div class="event-speaker">Gastón García (GTIIT / UNLP-CONICET)</div>
-                        </div>
-                    </div>
-
-                    <div class="schedule-row">
-                        <div class="time-badge">15:00 – 16:00</div>
-                        <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Mini-Course 2 (Part I)</span> Short Course on Finite Fields and Applications</div>
-                            <div class="event-speaker">Ricardo Podestá (GTIIT / UNC-CONICET)</div>
-                        </div>
-                    </div>
-
-                    <div class="break-banner">
-                        <span>Coffee Break</span>
-                        <span style="font-family: monospace;">16:00 – 16:30</span>
                     </div>
 
                     <div class="schedule-row">
                         <div class="time-badge">16:30 – 17:00</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Contributed Talk 1</span> A <em>p</em>-adic (<em>p</em> &equiv; 3 (mod 4)) depth-5 supercongruence for Gaussian <em>p</em>-th power sums over a square</div>
+                            <div class="event-title"><span class="type-pill">Talk 1</span> A <em>p</em>-adic (<em>p</em> &equiv; 3 (mod 4)) depth-5 supercongruence for Gaussian <em>p</em>-th power sums over a square</div>
                             <div class="event-speaker">Faith Shadow Zottor (GTIIT) &bull; Joint work with Nikita Kalinin</div>
+                            <div style="margin-top: 0.45rem;">
+                                <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('zottor')">View Abstract</button>
+                            </div>
                         </div>
                     </div>
 
                     <div class="schedule-row">
                         <div class="time-badge">17:00 – 18:00</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Posters</span> Poster Session &amp; Discussion</div>
-                            <div class="event-speaker">Josefina Barrionuevo (GTIIT / UNC), Paula Chiaparoli (UNC), &amp; TBA</div>
+                            <div class="event-title"><span class="type-pill">Plenary Lecture 1</span> 2-adic valuations and tropical/combinatorial geometry (TBA)</div>
+                            <div class="event-speaker">Nikita Kalinin (GTIIT)</div>
+                            <div style="margin-top: 0.45rem;">
+                                <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('kalinin')">View Abstract</button>
+                            </div>
                         </div>
                     </div>
 
@@ -988,53 +946,73 @@
                         <span style="font-family: monospace;">18:00 – 18:45</span>
                     </div>
 
-                    <div class="block-header">Evening Mini-Courses (Room E2-211)</div>
+                    <div class="block-header">Friday Evening — Mini-Courses (Room E2-211, South Campus)</div>
 
                     <div class="schedule-row">
                         <div class="time-badge">18:45 – 19:30</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Mini-Course 1 (Part II)</span> Short Course on Finite Fields</div>
+                            <div class="event-title"><span class="type-pill">Mini-Course 1 (Lecture 1)</span> Finite Fields and Applications</div>
                             <div class="event-speaker">Gastón García (GTIIT / UNLP-CONICET)</div>
+                            <div style="margin-top: 0.45rem;">
+                                <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('garcia')">View Course Syllabus</button>
+                            </div>
                         </div>
                     </div>
 
                     <div class="schedule-row">
                         <div class="time-badge">19:30 – 20:15</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Mini-Course 2 (Part II)</span> Short Course on Finite Fields and Applications</div>
+                            <div class="event-title"><span class="type-pill">Mini-Course 2 (Lecture 1)</span> Algebraic Coding Theory over Finite Fields</div>
                             <div class="event-speaker">Ricardo Podestá (GTIIT / UNC-CONICET)</div>
+                            <div style="margin-top: 0.45rem;">
+                                <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('podesta')">View Course Syllabus</button>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="block-header" style="background: var(--gold-100); color: var(--navy-900); border: 1px solid rgba(156, 124, 62, 0.4);">Evening Social Event — GTIIT Canteen (First Floor)</div>
+                    <div class="block-header" style="background: var(--gold-100); color: var(--navy-900); border: 1px solid rgba(184, 150, 80, 0.45);">Friday Night Social Event — GTIIT Canteen (First Floor)</div>
 
-                    <div class="schedule-row" onclick="openJazzPosterModal()" style="cursor: pointer; background: linear-gradient(90deg, rgba(253, 248, 236, 0.75) 0%, rgba(255, 255, 255, 1) 100%); border-radius: 0.75rem; padding: 1rem 0.75rem; border: 1px solid rgba(156, 124, 62, 0.38); margin-top: 0.4rem; transition: all 0.2s;">
-                        <div class="time-badge" style="background: var(--navy-900); color: var(--gold-400); border-color: var(--navy-900);">20:30 – Late</div>
+                    <div class="schedule-row" onclick="openJazzPosterModal()" style="cursor: pointer; background: linear-gradient(90deg, rgba(253, 248, 236, 0.75) 0%, rgba(255, 255, 255, 1) 100%); border-radius: 0.75rem; padding: 1rem 0.75rem; border: 1px solid rgba(184, 150, 80, 0.45); margin-top: 0.4rem; transition: all 0.2s;">
+                        <div class="time-badge" style="background: var(--navy-900); color: var(--gold-400); border-color: var(--navy-900);">20:30</div>
                         <div style="flex: 1;">
                             <div class="event-title" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem;">
                                 <span class="type-pill" style="background: var(--gold-400); color: var(--navy-950);">Social • Jazz</span>
                                 <span style="text-decoration: underline; text-decoration-color: var(--gold-500); text-underline-offset: 3px;">Jazz Night at the Canteen</span>
-                                <span style="font-size: 0.75rem; font-weight: 700; color: var(--gold-600); background: white; border: 1px solid rgba(156, 124, 62, 0.45); padding: 0.15rem 0.6rem; border-radius: 9999px; display: inline-flex; align-items: center; gap: 0.3rem;">
+                                <span style="font-size: 0.75rem; font-weight: 700; color: var(--gold-600); background: white; border: 1px solid rgba(184, 150, 80, 0.45); padding: 0.15rem 0.6rem; border-radius: 9999px; display: inline-flex; align-items: center; gap: 0.3rem;">
                                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
                                     View Concert Poster
                                 </span>
                             </div>
                             <div class="event-speaker" style="color: var(--navy-800); font-weight: 500;">
-                                <strong>The Three-Body Swing — Trío Technião</strong> (Luca Fanelli, Uri Onn, Gastón Sánchez Sarmiento) at GTIIT Canteen — First Floor
+                                “The Three-Body Swing — Trío Technião” (Luca Fanelli, Uri Onn, Gastón Sánchez Sarmiento), GTIIT Canteen — First Floor
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- ==================== DAY 2 PANEL ==================== -->
+                <!-- ==================== DAY 2 PANEL (CONCLUDES AT 18:30, NO SATURDAY DINNER) ==================== -->
                 <div class="schedule-day-panel" id="panel-d2">
-                    <div class="block-header">Saturday Morning Session (Room E2-211)</div>
+                    <div class="block-header">Saturday Morning — Block 1: Mini-Courses (Room E2-211, South Campus)</div>
 
                     <div class="schedule-row">
-                        <div class="time-badge">09:00 – 10:00</div>
+                        <div class="time-badge">08:30 – 09:15</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Plenary Lecture 3</span> Title &amp; Abstract TBA</div>
-                            <div class="event-speaker">Nikita Kalinin (GTIIT)</div>
+                            <div class="event-title"><span class="type-pill">Mini-Course 1 (Lecture 2)</span> Finite Fields and Applications</div>
+                            <div class="event-speaker">Gastón García (GTIIT / UNLP-CONICET)</div>
+                            <div style="margin-top: 0.45rem;">
+                                <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('garcia')">View Course Syllabus</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="schedule-row">
+                        <div class="time-badge">09:15 – 10:00</div>
+                        <div style="flex: 1;">
+                            <div class="event-title"><span class="type-pill">Mini-Course 2 (Lecture 2)</span> Algebraic Coding Theory over Finite Fields</div>
+                            <div class="event-speaker">Ricardo Podestá (GTIIT / UNC-CONICET)</div>
+                            <div style="margin-top: 0.45rem;">
+                                <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('podesta')">View Course Syllabus</button>
+                            </div>
                         </div>
                     </div>
 
@@ -1043,33 +1021,94 @@
                         <span style="font-family: monospace;">10:00 – 10:30</span>
                     </div>
 
+                    <div class="block-header">Saturday Morning — Block 2: Scientific Talks (Room E2-211, South Campus)</div>
+
                     <div class="schedule-row">
                         <div class="time-badge">10:30 – 11:00</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Contributed Talk 2</span> Homomorphic Matrix Multiplication Based on Polynomial Arithmetic and Galois Automorphisms</div>
-                            <div class="event-speaker">Xiaopeng Zheng (Shantou University)</div>
+                            <div class="event-title"><span class="type-pill">Talk 2</span> Homomorphic Matrix Multiplication Based on Polynomial Arithmetic and Galois Automorphisms</div>
+                            <div class="event-speaker">Xiaopeng Zheng (STU)</div>
+                            <div style="margin-top: 0.45rem;">
+                                <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('zheng')">View Abstract</button>
+                            </div>
                         </div>
                     </div>
 
                     <div class="schedule-row">
-                        <div class="time-badge">11:00 – 11:30</div>
+                        <div class="time-badge">11:00 – 12:00</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Contributed Talk 3</span> Title &amp; Abstract TBA</div>
-                            <div class="event-speaker">Anwita Bhowmik (Online via Zoom)</div>
-                        </div>
-                    </div>
-
-                    <div class="schedule-row">
-                        <div class="time-badge">11:30 – 12:00</div>
-                        <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Closing</span> Closing Remarks &amp; Open Discussion</div>
-                            <div class="event-speaker">Organizing Committee • Room E2-211, South Campus</div>
+                            <div class="event-title"><span class="type-pill">Plenary Lecture 2</span> Spectral graph theory and finite fields (TBA)</div>
+                            <div class="event-speaker">Sergey Goryainov (Hebei Normal University)</div>
+                            <div style="margin-top: 0.45rem;">
+                                <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('goryainov')">View Abstract</button>
+                            </div>
                         </div>
                     </div>
 
                     <div class="break-banner">
-                        <span>Workshop Lunch</span>
+                        <span>Lunch Break</span>
                         <span style="font-family: monospace;">12:00 – 14:00</span>
+                    </div>
+
+                    <div class="block-header">Saturday Afternoon — Block 3: Mini-Courses (Room E2-211, South Campus)</div>
+
+                    <div class="schedule-row">
+                        <div class="time-badge">14:00 – 14:45</div>
+                        <div style="flex: 1;">
+                            <div class="event-title"><span class="type-pill">Mini-Course 1 (Lecture 3)</span> Finite Fields and Applications</div>
+                            <div class="event-speaker">Gastón García (GTIIT / UNLP-CONICET)</div>
+                            <div style="margin-top: 0.45rem;">
+                                <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('garcia')">View Course Syllabus</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="schedule-row">
+                        <div class="time-badge">14:45 – 15:30</div>
+                        <div style="flex: 1;">
+                            <div class="event-title"><span class="type-pill">Mini-Course 2 (Lecture 3)</span> Algebraic Coding Theory over Finite Fields</div>
+                            <div class="event-speaker">Ricardo Podestá (GTIIT / UNC-CONICET)</div>
+                            <div style="margin-top: 0.45rem;">
+                                <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('podesta')">View Course Syllabus</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="break-banner">
+                        <span>Coffee Break</span>
+                        <span style="font-family: monospace;">15:30 – 16:00</span>
+                    </div>
+
+                    <div class="block-header">Saturday Afternoon — Block 4: Scientific Talks &amp; Posters (Room E2-211, South Campus)</div>
+
+                    <div class="schedule-row">
+                        <div class="time-badge">16:00 – 16:30</div>
+                        <div style="flex: 1;">
+                            <div class="event-title"><span class="type-pill">Talk 3</span> Contributed Talk (TBA)</div>
+                            <div class="event-speaker">Anwita Bhowmik (Remote via Zoom)</div>
+                            <div style="margin-top: 0.45rem;">
+                                <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('bhowmik')">View Abstract</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="schedule-row">
+                        <div class="time-badge">16:30 – 17:30</div>
+                        <div style="flex: 1;">
+                            <div class="event-title"><span class="type-pill">Plenary Lecture 3</span> True minimum distances on BCH codes and Goppa codes</div>
+                            <div class="event-speaker">Hao Chen (Jinan University)</div>
+                            <div style="margin-top: 0.45rem;">
+                                <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('chen')">View Abstract</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="schedule-row">
+                        <div class="time-badge">17:30 – 18:30</div>
+                        <div style="flex: 1;">
+                            <div class="event-title"><span class="type-pill">Posters &amp; Closing</span> Poster Session &amp; Closing Remarks</div>
+                            <div class="event-speaker">Josefina Barrionuevo, Paula Chiaparoli, TBA &bull; Room E2-211, South Campus</div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1077,22 +1116,23 @@
             <!-- Printable PDF Schedule Download Button -->
             <div class="schedule-actions">
                 <a href="ffaws26_schedule.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-download">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9c7c3e" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8c7344" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                     Download Printable Program (PDF)
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- ==================== REGISTRATION CALLOUT SECTION ==================== -->
-    <section id="registration" class="bg-navy">
+    <!-- ==================== VENUE, REGISTRATION & CONTACT ==================== -->
+    <section id="venue" style="background-color: #F1F5F9;">
         <div class="container">
+            <!-- Participant Registration Callout Card -->
             <div class="reg-callout-card">
                 <span class="section-tag" style="color: var(--gold-400);">Join FFAWS'26</span>
                 <h2 class="section-title font-serif" style="color: white; margin-top: 0.4rem;">Participant Registration</h2>
                 <div class="gold-divider"></div>
                 <p style="color: #CBD5E1; max-width: 620px; margin: 0 auto; font-size: 1.02rem; line-height: 1.65;">
-                    Registration is open and free of charge for students, postdoctoral fellows, and researchers. Please complete the official online registration form to confirm your attendance and campus access at GTIIT South Campus.
+                    Registration is open and free of charge for students, postdoctoral fellows, and researchers. Please complete the official online registration form to confirm your participation and campus access at GTIIT South Campus.
                 </p>
 
                 <div class="reg-highlights">
@@ -1117,42 +1157,42 @@
                     </a>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- ==================== VENUE & CONTACT ==================== -->
-    <section id="venue">
-        <div class="container">
-            <div class="grid-4" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
-                <div>
-                    <span class="section-tag">Location &amp; Access</span>
-                    <h2 class="section-title font-serif">Venue: GTIIT South Campus</h2>
+            <!-- Venue Details & Organizer Contact -->
+            <div class="grid-4" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin-top: 0;">
+                <div class="card">
+                    <span class="section-tag">Venue &amp; Hospitality</span>
+                    <h2 class="section-title font-serif" style="font-size: 1.75rem;">GTIIT South Campus</h2>
                     <div class="gold-divider" style="margin-left: 0;"></div>
                     
                     <div class="room-highlight">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9c7c3e" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8c7344" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
                         <span>Room E2-211, South Campus</span>
                     </div>
 
-                    <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.65; margin-bottom: 0.5rem;">
+                    <p style="color: var(--text-muted); font-size: 0.94rem; line-height: 1.65;">
                         <strong>Guangdong Technion – Israel Institute of Technology (GTIIT)</strong><br>
                         South Campus, Room E2-211, Guanyi Road 66, Jinping District, Shantou, Guangdong 515063, China<br>
-                        <span style="font-size: 0.88rem; color: #475569;">广东以色列理工学院（南校区），广东省汕头市金平区广以路66号</span>
+                        <span style="font-size: 0.86rem; color: #475569;">广东以色列理工学院（南校区），广东省汕头市金平区广以路66号</span>
                     </p>
 
-                    <!-- Interactive Map Links (Amap/Gaode for Mainland China + OpenStreetMap Global) -->
+                    <div class="hospitality-note">
+                        <strong>Workshop Hospitality:</strong> Refreshments during coffee breaks, Friday buffet dinner (December 18, 18:00–18:45), and Saturday lunch (December 19, 12:00–14:00) are provided for registered participants.
+                    </div>
+
+                    <!-- Interactive Map Links -->
                     <div class="map-links-row">
                         <a href="https://uri.amap.com/search?keyword=%E5%B9%BF%E4%B8%9C%E4%BB%A5%E8%89%B2%E5%88%97%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%E5%8D%97%E6%A0%A1%E5%8C%BA&city=%E6%B1%95%E5%A4%B4" target="_blank" rel="noopener noreferrer" class="btn-map btn-map-primary">
                             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                            Open in Amap / 高德地图 (China)
+                            Open in Amap / 高德地图
                         </a>
                         <a href="https://www.openstreetmap.org/search?query=Guangdong%20Technion%20Israel%20Institute%20of%20Technology%20Shantou" target="_blank" rel="noopener noreferrer" class="btn-map btn-map-secondary">
                             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                            OpenStreetMap (Global)
+                            OpenStreetMap
                         </a>
                     </div>
 
-                    <div style="font-size: 0.86rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.5rem;">
+                    <div style="font-size: 0.85rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.45rem;">
                         <div>🚄 <strong>Shantou Station (汕头站):</strong> ~35 mins by taxi</div>
                         <div>🚄 <strong>Chaoshan Station (潮汕站):</strong> ~30 mins by taxi</div>
                         <div>✈️ <strong>Jieyang Chaoshan Airport (SWA):</strong> ~35 mins by taxi</div>
@@ -1162,10 +1202,11 @@
                 <div class="card" style="background: var(--navy-900); color: white; border-color: var(--navy-800); display: flex; flex-direction: column; justify-content: space-between;">
                     <div>
                         <span class="section-tag" style="color: var(--gold-400);">Workshop Organizer</span>
-                        <h3 style="color: white; margin-top: 0.4rem; font-size: 1.35rem;">Ricardo Podestá</h3>
-                        <p style="color: #94A3B8; font-size: 0.88rem; margin-top: 0.35rem;">Mathematics with Computer Science (MCS) Program<br>GTIIT / UNC-CONICET</p>
-                        <div style="margin-top: 1.5rem; font-size: 0.88rem; color: #CBD5E1; display: flex; flex-direction: column; gap: 0.65rem;">
-                            <div>🏢 Office L305, GTIIT, South Campus</div>
+                        <h3 style="color: white; margin-top: 0.4rem; font-size: 1.45rem;">Ricardo Podestá</h3>
+                        <p style="color: #94A3B8; font-size: 0.9rem; margin-top: 0.35rem;">Mathematics with Computer Science (MCS) Program<br>GTIIT / UNC-CONICET</p>
+                        <div style="margin-top: 1.5rem; font-size: 0.9rem; color: #CBD5E1; display: flex; flex-direction: column; gap: 0.7rem;">
+                            <div>🏢 Office L305, GTIIT South Campus</div>
+                            <div>📍 Guanyi Road 66, Jinping District, Shantou 515063, China</div>
                             <div>✉️ <a href="mailto:ricardo.podesta@gtiit.edu.cn" style="color: var(--gold-400); text-decoration: none;">ricardo.podesta@gtiit.edu.cn</a></div>
                         </div>
                     </div>
@@ -1182,8 +1223,8 @@
     <footer style="background-color: var(--navy-950); color: #94A3B8; padding: 2.5rem 0; border-top: 1px solid var(--navy-800); text-align: center; font-size: 0.86rem;">
         <div class="container" style="display: flex; flex-direction: column; gap: 0.45rem;">
             <div style="color: white; font-weight: 700;">FFAWS'26 — Finite Fields and Applications: Workshop &amp; School</div>
-            <div>Guangdong Technion – Israel Institute of Technology (GTIIT) • <span style="font-family: var(--font-serif); font-style: italic; color: var(--gold-400);">“Dream it, Do it!”</span></div>
-            <div style="font-size: 0.8rem; color: #64748B;">Organizer: Ricardo Podestá (Office L305, GTIIT, South Campus • ricardo.podesta@gtiit.edu.cn) • December 18–19, 2026</div>
+            <div>Guangdong Technion – Israel Institute of Technology (GTIIT) &bull; <span style="font-family: var(--font-serif); font-style: italic; color: var(--gold-400);">“Dream it, Do it!”</span></div>
+            <div style="font-size: 0.8rem; color: #64748B;">Organizer: Ricardo Podestá (GTIIT / UNC-CONICET) &bull; Office L305, GTIIT South Campus, Guanyi Road 66, Jinping District, Shantou, Guangdong 515063, China &bull; December 18–19, 2026</div>
         </div>
     </footer>
 
@@ -1200,28 +1241,28 @@
         // Speaker, Lecturer & Poster Data
         const speakerData = {
             chen: {
-                category: "Plenary Lecture 1 • Friday, Dec 18 (09:15 – 10:15)",
+                category: "Plenary Lecture 3 • Saturday, Dec 19 (16:30 – 17:30)",
                 name: "Hao CHEN",
                 affil: "Jinan University",
                 title: "True minimum distances on BCH codes and Goppa codes",
-                text: "Abstract coming soon."
+                text: "Invited plenary lecture on minimum distances of BCH and Goppa codes over finite fields. Abstract TBA."
             },
             goryainov: {
-                category: "Plenary Lecture 2 • Friday, Dec 18 (10:45 – 11:45)",
+                category: "Plenary Lecture 2 • Saturday, Dec 19 (11:00 – 12:00)",
                 name: "Sergey GORYAINOV",
-                affil: "Hebei Normal University (HNU)",
-                title: "Title & Abstract TBA",
-                text: "Abstract coming soon."
+                affil: "Hebei Normal University",
+                title: "Spectral graph theory and finite fields (TBA)",
+                text: "Invited plenary lecture on spectral graph theory and finite fields. Abstract TBA."
             },
             kalinin: {
-                category: "Plenary Lecture 3 • Saturday, Dec 19 (09:00 – 10:00)",
+                category: "Plenary Lecture 1 • Friday, Dec 18 (17:00 – 18:00)",
                 name: "Nikita KALININ",
                 affil: "GTIIT",
-                title: "Title & Abstract TBA",
-                text: "Abstract coming soon."
+                title: "2-adic valuations and tropical/combinatorial geometry (TBA)",
+                text: "Invited plenary lecture on 2-adic valuations and tropical/combinatorial geometry. Abstract TBA."
             },
             zottor: {
-                category: "Contributed Talk 1 • Friday, Dec 18 (16:30 – 17:00)",
+                category: "Talk 1 • Friday, Dec 18 (16:30 – 17:00)",
                 name: "Faith Shadow ZOTTOR",
                 affil: "GTIIT • Joint work with Nikita Kalinin",
                 title: "A <em>p</em>-adic (<em>p</em> &equiv; 3 (mod 4)) depth-5 supercongruence for Gaussian <em>p</em>-th power sums over a square",
@@ -1230,48 +1271,48 @@
                       "<em>G</em><sub><em>n</em></sub>(<em>p</em>) = &sum;<sub><em>a</em>=1</sub><sup><em>p</em>&minus;1</sup> &sum;<sub><em>b</em>=1</sub><sup><em>p</em>&minus;1</sup> (<em>a</em> + <em>bi</em>)<sup><em>n</em></sup> &isin; &#x2124;[<em>i</em>]." +
                       "</div>" +
                       "We study the <em>p</em>-adic valuation of these Gaussian power sums for <em>n</em> &le; <em>p</em>, <em>n</em> = <em>r</em>(<em>p</em> &minus; 1) and show that it is governed by the interaction of the fourfold symmetry of the square, ordinary power-sum congruences, and Bernoulli numbers.<br><br>" +
-                      "If <em>p</em> &equiv; 3 (mod 4) and <em>p</em> &ge; 7 then we prove an unexpectedly deep supercongruence<br>" +
+                      "If <em>p</em> &equiv; 3 (mod 4) and <em>p</em> &ge; 7 then we prove an unexpectedly deep supercongruence:<br>" +
                       "<div style='text-align: center; margin: 0.75rem 0 0.25rem 0; font-family: var(--font-serif); color: var(--navy-900); font-size: 1rem;'>" +
                       "<em>G</em><sub><em>p</em></sub>(<em>p</em>) &equiv; &minus;<span style='display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.85em; line-height: 1.1; margin: 0 0.2rem;'><span style='border-bottom: 1px solid currentColor; padding: 0 0.2rem;'><em>p</em><sup>5</sup></span><span style='padding: 0 0.2rem;'>12</span></span>(<em>p</em> &minus; 1)<sup>2</sup>(<em>p</em> &minus; 2)(1 &minus; <em>i</em>)<em>B</em><sub><em>p</em>&minus;3</sub> (mod <em>p</em><sup>6</sup>)." +
                       "</div>"
             },
             zheng: {
-                category: "Contributed Talk 2 • Saturday, Dec 19 (10:30 – 11:00)",
+                category: "Talk 2 • Saturday, Dec 19 (10:30 – 11:00)",
                 name: "Xiaopeng ZHENG",
                 affil: "Shantou University (STU)",
                 title: "Homomorphic Matrix Multiplication Based on Polynomial Arithmetic and Galois Automorphisms",
                 text: "We present a method for homomorphic matrix multiplication based on polynomial arithmetic and Galois automorphisms. Let <em>m</em> = <em>m</em><sub>1</sub><em>m</em><sub>2</sub><em>m</em><sub>3</sub>, where the three factors are pairwise coprime. We first construct polynomial encodings of matrices in the cyclotomic number field <em>K</em> = &#x211A;[<em>x</em>]/(&Phi;<sub><em>m</em></sub>(<em>x</em>)). We use a basis and its trace-dual basis to encode the shared index in the two input matrices, respectively. Multiplying the two encodings in <em>K</em> and taking the relative trace to the subfield &#x211A;(&zeta;<sub><em>m</em><sub>1</sub><em>m</em><sub>3</sub></sub>) yields an encoding of the matrix product.<br><br>For a prime <em>p</em> that does not divide <em>m</em>, we apply this construction in the BGV homomorphic encryption scheme with plaintext ring &#x1D53D;<sub><em>p</em></sub>[<em>x</em>]/(&Phi;<sub><em>m</em></sub>(<em>x</em>)). We evaluate the relative trace using Galois automorphisms and additions. For input matrices of sizes <em>r</em> &times; <em>s</em> and <em>s</em> &times; <em>t</em> satisfying <em>r</em> &le; &phi;(<em>m</em><sub>1</sub>), <em>s</em> &le; &phi;(<em>m</em><sub>2</sub>), and <em>t</em> &le; &phi;(<em>m</em><sub>3</sub>), the method uses one ciphertext&ndash;ciphertext multiplication and at most 2 log<sub>2</sub> &phi;(<em>m</em><sub>2</sub>) homomorphic automorphisms."
             },
             bhowmik: {
-                category: "Contributed Talk 3 • Saturday, Dec 19 (11:00 – 11:30)",
+                category: "Talk 3 • Saturday, Dec 19 (16:00 – 16:30)",
                 name: "Anwita BHOWMIK",
-                affil: "Online via Zoom",
-                title: "Title & Abstract TBA",
-                text: "Abstract coming soon."
+                affil: "Remote via Zoom",
+                title: "Contributed Talk (TBA)",
+                text: "Contributed talk delivered remotely via Zoom. Abstract TBA."
             },
             garcia: {
-                category: "Mini-Course 1 (Parts I & II) • Friday, Dec 18 (14:00–15:00 & 18:45–19:30)",
+                category: "Mini-Course 1 (3 Lectures) • Fri Dec 18 18:45–19:30 · Sat Dec 19 08:30–09:15 & 14:00–14:45",
                 name: "Gastón GARCÍA",
                 affil: "GTIIT / UNLP-CONICET",
-                title: "Short Course on Finite Fields",
-                text: "Foundational two-part mini-course covering the algebraic structure of finite fields, field extensions, Frobenius endomorphisms, polynomials over &#x1D53D;<sub><em>q</em></sub>, and arithmetic applications."
+                title: "Finite Fields and Applications",
+                text: "Foundational three-lecture mini-course covering the algebraic structure of finite fields, field extensions, Frobenius endomorphisms, polynomials over &#x1D53D;<sub><em>q</em></sub>, and arithmetic applications."
             },
             podesta: {
-                category: "Mini-Course 2 (Parts I & II) • Friday, Dec 18 (15:00–16:00 & 19:30–20:15)",
+                category: "Mini-Course 2 (3 Lectures) • Fri Dec 18 19:30–20:15 · Sat Dec 19 09:15–10:00 & 14:45–15:30",
                 name: "Ricardo PODESTÁ",
                 affil: "GTIIT / UNC-CONICET",
-                title: "Short Course on Finite Fields and Applications",
-                text: "Foundational two-part mini-course introducing linear codes, dual codes, weight enumerators, cyclic codes, and applications of finite fields in coding theory and combinatorics."
+                title: "Algebraic Coding Theory over Finite Fields",
+                text: "Foundational three-lecture mini-course introducing linear codes, dual codes, weight enumerators, cyclic codes, and applications of finite fields in coding theory and combinatorics."
             },
             barrionuevo: {
-                category: "Poster Session • Friday, Dec 18 (17:00 – 18:00)",
+                category: "Poster Session • Saturday, Dec 19 (17:30 – 18:30)",
                 name: "Josefina BARRIONUEVO",
                 affil: "GTIIT / UNC",
                 title: "Graphs associated to symplectic Lie algebras over finite fields",
                 text: "Poster presentation investigating combinatorial and spectral properties of graphs constructed from symplectic Lie algebras over finite fields."
             },
             chiaparoli: {
-                category: "Poster Session • Friday, Dec 18 (17:00 – 18:00)",
+                category: "Poster Session • Saturday, Dec 19 (17:30 – 18:30)",
                 name: "Paula CHIAPAROLI",
                 affil: "UNC",
                 title: "Di-Cayley graphs",
@@ -1318,9 +1359,9 @@
             const s = speakerData[id];
             if (!s) return;
             document.getElementById('modalContent').innerHTML = `
-                <div style="font-size: 0.78rem; font-weight: 700; color: var(--gold-500); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.35rem;">${s.category}</div>
+                <div style="font-size: 0.78rem; font-weight: 700; color: var(--gold-600); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.35rem;">${s.category}</div>
                 <h3 style="font-size: 1.4rem; color: var(--navy-900); font-weight: 800;">${s.name}</h3>
-                <p style="font-size: 0.88rem; color: var(--gold-500); font-weight: 700; margin-bottom: 1rem;">${s.affil}</p>
+                <p style="font-size: 0.88rem; color: var(--gold-600); font-weight: 700; margin-bottom: 1rem;">${s.affil}</p>
                 <div style="background: #F8FAFC; padding: 0.95rem 1.1rem; border-radius: 0.75rem; border: 1px solid var(--border-light); font-weight: 700; font-size: 0.95rem; color: var(--navy-900); margin-bottom: 1rem;">
                     “${s.title}”
                 </div>
@@ -1332,7 +1373,7 @@
         // Jazz Night Concert Poster Lightbox Modal
         function openJazzPosterModal() {
             document.getElementById('modalContent').innerHTML = `
-                <div style="font-size: 0.75rem; font-weight: 700; color: var(--gold-500); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.3rem;">Friday, December 18, 2026 • 20:30 – Late</div>
+                <div style="font-size: 0.75rem; font-weight: 700; color: var(--gold-600); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.3rem;">Friday, December 18, 2026 &bull; 20:30</div>
                 <h3 style="font-size: 1.35rem; color: var(--navy-900); font-weight: 800; margin-bottom: 0.85rem;">Jazz Night at the Canteen</h3>
                 <div style="border-radius: 1rem; overflow: hidden; border: 1px solid var(--border-light); background: var(--navy-950); margin-bottom: 1rem; max-height: 62vh; display: flex; align-items: center; justify-content: center;">
                     <img src="jazz-night-poster.jpg" alt="The Three-Body Swing — Trío Technião Concert Poster" style="width: 100%; max-height: 62vh; object-fit: contain; display: block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
@@ -1348,11 +1389,11 @@
                         </div>
                         <div style="font-size: 0.85rem; font-weight: 800; color: #FBBF24;">FRIDAY, DECEMBER 18, 2026 — 8:30 PM</div>
                         <div style="font-size: 0.8rem; color: #E2E8F0; margin-top: 0.2rem;">GTIIT Canteen — First Floor</div>
-                        <div style="font-size: 0.76rem; color: #CBD5E1; margin-top: 0.65rem; font-style: italic;">Concert followed by an OPEN JAM SESSION • Bring your own instrument!</div>
+                        <div style="font-size: 0.76rem; color: #CBD5E1; margin-top: 0.65rem; font-style: italic;">Concert followed by an OPEN JAM SESSION &bull; Bring your own instrument!</div>
                     </div>
                 </div>
                 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;">
-                    <span style="font-size: 0.82rem; color: var(--text-muted);">Concert followed by an Open Jam Session • GTIIT Canteen (1st Floor)</span>
+                    <span style="font-size: 0.82rem; color: var(--text-muted);">Concert followed by an Open Jam Session &bull; GTIIT Canteen (First Floor)</span>
                     <a href="jazz-night-poster.jpg" target="_blank" rel="noopener noreferrer" class="btn-modal" style="width: auto; padding: 0.55rem 1rem;">
                         Open Full Poster Image ↗
                     </a>
@@ -1367,6 +1408,9 @@
         function closeSpeakerForce() {
             document.getElementById('speakerModal').style.display = 'none';
         }
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeSpeakerForce();
+        });
     </script>
 </body>
 </html>
