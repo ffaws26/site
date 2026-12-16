@@ -688,7 +688,7 @@
                                 </div>
                             </div>
                             <div class="speaker-talk-preview">
-                                “Spectral graph theory and finite fields (TBA)”
+                                “Erdos-Ko-Rado combinatorics of strongly regular graphs”
                             </div>
                         </div>
                         <button class="btn-modal" onclick="openSpeaker('goryainov')">View Abstract</button>
@@ -702,10 +702,11 @@
                                 <div>
                                     <div class="speaker-name">Nikita KALININ</div>
                                     <div class="speaker-affil">GTIIT</div>
+                                    <div class="speaker-coauthor">Joint work with Yining Hu</div>
                                 </div>
                             </div>
                             <div class="speaker-talk-preview">
-                                “2-adic valuations and tropical/combinatorial geometry (TBA)”
+                                “Decoding Continued Fractions: Automata, Algebraicity, and Transcendence”
                             </div>
                         </div>
                         <button class="btn-modal" onclick="openSpeaker('kalinin')">View Abstract</button>
@@ -858,23 +859,39 @@
                         <button class="btn-modal" onclick="openSpeaker('chiaparoli')">View Abstract</button>
                     </div>
 
-                    <!-- Third Poster Slot (TBA) -->
-                    <div class="speaker-card" style="border-style: dashed; background: #F8FAFC;">
+                    <!-- Denis VIDELA -->
+                    <div class="speaker-card">
                         <div>
                             <div class="speaker-head">
-                                <div class="speaker-avatar" style="background: #E2E8F0; color: #64748B; border-color: #CBD5E1;">TBA</div>
+                                <div class="speaker-avatar">DV</div>
                                 <div>
-                                    <div class="speaker-name" style="color: var(--text-muted);">TBA</div>
-                                    <div class="speaker-affil" style="color: #94A3B8;">Poster Slot Available</div>
+                                    <div class="speaker-name">Denis VIDELA</div>
+                                    <div class="speaker-affil">UNC</div>
                                 </div>
                             </div>
-                            <div class="speaker-talk-preview" style="color: #94A3B8;">
-                                “Poster Slot Available”
+                            <div class="speaker-talk-preview">
+                                “Generalized paley graphs”
                             </div>
                         </div>
-                        <a href="https://forms.cloud.microsoft/r/yCUDs06L5k?origin=lprLink" target="_blank" rel="noopener noreferrer" class="btn-modal" style="border-style: dashed;">
-                            Submit Interest via Registration Form ↗
-                        </a>
+                        <button class="btn-modal" onclick="openSpeaker('videla')">View Abstract</button>
+                    </div>
+
+                    <!-- Usman MUSHRRAF -->
+                    <div class="speaker-card">
+                        <div>
+                            <div class="speaker-head">
+                                <div class="speaker-avatar">UM</div>
+                                <div>
+                                    <div class="speaker-name">Usman MUSHRRAF</div>
+                                    <div class="speaker-affil">University of Campania</div>
+                                    <div class="speaker-coauthor">Joint work with Ferdinando Zullo</div>
+                                </div>
+                            </div>
+                            <div class="speaker-talk-preview">
+                                “Algebraic and Combinatorial Aspects of One-Weight Sum-Rank-Metric Codes”
+                            </div>
+                        </div>
+                        <button class="btn-modal" onclick="openSpeaker('mushrraf')">View Abstract</button>
                     </div>
                 </div>
             </div>
@@ -933,8 +950,8 @@
                     <div class="schedule-row">
                         <div class="time-badge">17:00 – 18:00</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Plenary Lecture 1</span> 2-adic valuations and tropical/combinatorial geometry (TBA)</div>
-                            <div class="event-speaker">Nikita Kalinin (GTIIT)</div>
+                            <div class="event-title"><span class="type-pill">Plenary Lecture 1</span> Decoding Continued Fractions: Automata, Algebraicity, and Transcendence</div>
+                            <div class="event-speaker">Nikita Kalinin (GTIIT) &bull; Joint work with Yining Hu</div>
                             <div style="margin-top: 0.45rem;">
                                 <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('kalinin')">View Abstract</button>
                             </div>
@@ -1037,7 +1054,7 @@
                     <div class="schedule-row">
                         <div class="time-badge">11:00 – 12:00</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Plenary Lecture 2</span> Spectral graph theory and finite fields (TBA)</div>
+                            <div class="event-title"><span class="type-pill">Plenary Lecture 2</span> Erdos-Ko-Rado combinatorics of strongly regular graphs</div>
                             <div class="event-speaker">Sergey Goryainov (Hebei Normal University)</div>
                             <div style="margin-top: 0.45rem;">
                                 <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('goryainov')">View Abstract</button>
@@ -1107,7 +1124,7 @@
                         <div class="time-badge">17:30 – 18:30</div>
                         <div style="flex: 1;">
                             <div class="event-title"><span class="type-pill">Posters &amp; Closing</span> Poster Session &amp; Closing Remarks</div>
-                            <div class="event-speaker">Josefina Barrionuevo, Paula Chiaparoli, TBA &bull; Room E2-211, South Campus</div>
+                            <div class="event-speaker">Josefina Barrionuevo, Paula Chiaparoli, Denis Videla, Usman Mushrraf &bull; Room E2-211, South Campus</div>
                         </div>
                     </div>
                 </div>
@@ -1251,8 +1268,19 @@
                 category: "Plenary Lecture 2 • Saturday, Dec 19 (11:00 – 12:00)",
                 name: "Sergey GORYAINOV",
                 affil: "Hebei Normal University",
-                title: "Spectral graph theory and finite fields (TBA)",
-                text: "Invited plenary lecture on spectral graph theory and finite fields. Abstract TBA."
+                title: "Erdos-Ko-Rado combinatorics of strongly regular graphs",
+                text: "In 2015, it was proposed by Godsil and Meagher in their book to study analogues of the classical Erdos-Ko-Rado theorem in different contexts, including the context of strongly regular graphs, namely, the block graphs of orthogonal arrays and the block graphs of Steiner 2-designs, which essentially means studying maximum cliques in such graphs. In my talk, I plan to gently introduce strongly regular graphs (a central class of graphs in algebraic graph theory), their Erdos-Ko-Rado combinatorics and recent advances in this area."
+            },
+            kalinin: {
+                category: "Plenary Lecture 1 • Friday, Dec 18 (17:00 – 18:00)",
+                name: "Nikita KALININ",
+                affil: "GTIIT • Joint work with Yining Hu",
+                title: "Decoding Continued Fractions: Automata, Algebraicity, and Transcendence",
+                text: "<p style='margin-bottom: 0.75rem;'>Christol's theorem establishes a remarkable connection between algebra and theoretical computer science: a formal power series over a finite field is algebraic if and only if its coefficient sequence is automatic. This raises a natural question: does a similar relationship hold for continued fraction expansions?</p>" +
+                      "<p style='margin-bottom: 0.75rem;'>We will discuss the historical development of this problem, from the pioneering work of Baum and Sweet in the 1970s to the question posed by Mendès France and its subsequent negative resolution by Mkaouar.</p>" +
+                      "<p style='margin-bottom: 0.75rem;'>We will then show that, in the setting of algebraically independent partial quotients, algebraicity implies automaticity. Furthermore, combining classical identities for Hankel determinants with the theory of automatic sequences, we establish necessary conditions on the distribution of partial quotients. These conditions yield explicit examples demonstrating that automaticity alone is not sufficient for algebraicity.</p>" +
+                      "<p style='margin-bottom: 0.75rem;'>The talk will emphasize the interplay between number theory, combinatorics, and automata theory.</p>" +
+                      "<p style='font-style: italic; color: var(--navy-900); font-weight: 600;'>Based on joint work with Yining Hu.</p>"
             },
             kalinin: {
                 category: "Plenary Lecture 1 • Friday, Dec 18 (17:00 – 18:00)",
@@ -1317,6 +1345,21 @@
                 affil: "UNC",
                 title: "Di-Cayley graphs",
                 text: "Poster presentation exploring structural and algebraic properties of di-Cayley graphs."
+            },
+            videla: {
+                category: "Poster Session • Saturday, Dec 19 (17:30 – 18:30)",
+                name: "Denis VIDELA",
+                affil: "UNC",
+                title: "Generalized paley graphs",
+                text: "TBA"
+            },
+            mushrraf: {
+                category: "Poster Session • Saturday, Dec 19 (17:30 – 18:30)",
+                name: "Usman MUSHRRAF",
+                affil: "University of Campania • Joint work with Ferdinando Zullo",
+                title: "Algebraic and Combinatorial Aspects of One-Weight Sum-Rank-Metric Codes",
+                text: "<p style='margin-bottom: 0.75rem;'>In a one-weight code, every nonzero codeword has the same weight. In the Hamming and rank metrics these codes are fully classified as (direct sums of) simplex codes, but the sum-rank metric is much richer. We use finite geometry to study three classes of one-weight sum-rank metric codes. First, we fully classify constant rank-list codes, where every nonzero codeword has the same tuple of ranks; this extends the known rank-metric results. Second, we give the first examples and partial structural results for constant rank-profile codes, where the rank tuple is the same up to reordering. Finally, we study one-weight MSRD codes. In dimension 2, they come from partitions of scattered linear sets on the projective line. In dimension 3, they exist exactly when certain 2-fold blocking sets in the projective plane exist, which gives new bounds and nonexistence results over some fields.</p>" +
+                      "<p style='font-style: italic; color: var(--navy-900); font-weight: 600;'>Joint work with Ferdinando Zullo</p>"
             }
         };
 
