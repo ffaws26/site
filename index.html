@@ -50,11 +50,11 @@
         .brand-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: white; }
         .brand-text { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; }
         .brand-sub { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: #94A3B8; }
-        
+
         .nav-links { display: flex; align-items: center; gap: 1.85rem; list-style: none; }
         .nav-links a { color: #E2E8F0; text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
         .nav-links a:hover { color: var(--gold-400); }
-        
+
         .btn-register {
             background-color: var(--gold-400); color: var(--navy-950) !important;
             padding: 0.65rem 1.4rem; border-radius: 0.75rem; font-weight: 700 !important;
@@ -180,114 +180,112 @@
         .card h3 { font-size: 1.15rem; color: var(--navy-900); margin-bottom: 0.5rem; }
         .card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.55; }
 
-        /* Campus & Host City Photo Showcase (Inside #about) */
-        .campus-showcase {
-            margin-top: 4rem;
+        /* Campus & Host City Showcase Photos (Directly under Academic Scope) */
+        .venue-photos-wrap {
+            margin-top: 3.5rem;
             padding-top: 3rem;
             border-top: 1px solid var(--border-light);
         }
-        .campus-photo-grid {
+        .venue-photos-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.5rem;
-            margin-top: 2rem;
-            text-align: left;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.75rem;
+            margin-top: 1.75rem;
         }
-        .campus-photo-card {
+        .photo-card {
             background: var(--card-bg);
-            border: 1px solid var(--border-light);
             border-radius: 1.25rem;
+            border: 1px solid var(--border-light);
             overflow: hidden;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 4px 12px rgba(13, 35, 66, 0.06);
             transition: all 0.3s ease;
             cursor: pointer;
-            display: flex;
-            flex-direction: column;
+            text-align: left;
         }
-        .campus-photo-card:hover {
+        .photo-card:hover {
             border-color: var(--gold-500);
             transform: translateY(-3px);
-            box-shadow: 0 12px 24px -5px rgba(13, 35, 66, 0.12);
+            box-shadow: 0 14px 26px -6px rgba(13, 35, 66, 0.14);
         }
-        .campus-photo-frame {
-            width: 100%;
-            height: 260px;
-            background: var(--navy-900);
-            overflow: hidden;
+        .photo-frame {
             position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 100%);
+            overflow: hidden;
         }
-        .campus-photo-frame img {
+        .photo-frame img {
             width: 100%;
             height: 100%;
             object-fit: cover;
             display: block;
-            transition: transform 0.35s ease;
+            transition: transform 0.4s ease;
         }
-        .campus-photo-card:hover .campus-photo-frame img {
+        .photo-card:hover .photo-frame img {
             transform: scale(1.03);
         }
-        .campus-photo-fallback {
+        .photo-fallback {
             display: none;
             width: 100%;
             height: 100%;
-            background: linear-gradient(150deg, var(--navy-950) 0%, var(--navy-900) 60%, var(--navy-700) 100%);
-            color: var(--gold-100);
+            padding: 1.5rem;
+            color: #E2E8F0;
             flex-direction: column;
             align-items: center;
             justify-content: center;
             text-align: center;
-            padding: 1.5rem;
-            gap: 0.45rem;
+            gap: 0.5rem;
         }
-        .campus-photo-fallback .fallback-title {
-            font-family: var(--font-serif);
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: var(--gold-400);
-        }
-        .campus-photo-fallback .fallback-file {
-            font-family: monospace;
-            font-size: 0.8rem;
-            color: #CBD5E1;
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(212, 175, 55, 0.35);
-            padding: 0.25rem 0.65rem;
-            border-radius: 0.5rem;
-        }
-        .campus-photo-body {
-            padding: 1.25rem 1.4rem;
-            display: flex;
-            flex-direction: column;
-            gap: 0.35rem;
-        }
-        .campus-photo-head {
+        .photo-caption {
+            padding: 1.15rem 1.35rem;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 0.75rem;
-            flex-wrap: wrap;
+            gap: 1rem;
         }
-        .campus-photo-head h3 {
-            font-size: 1.1rem;
+        .photo-caption h4 {
+            font-size: 1.02rem;
+            font-weight: 700;
             color: var(--navy-900);
-            font-weight: 700;
+            margin-bottom: 0.2rem;
         }
-        .gold-pill {
-            display: inline-block;
-            font-size: 0.7rem;
-            font-weight: 700;
+        .photo-caption p {
+            font-size: 0.84rem;
+            color: var(--text-muted);
+        }
+        .photo-tag {
+            flex-shrink: 0;
+            font-size: 0.68rem;
+            font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.08em;
             color: var(--gold-600);
             background: var(--gold-100);
-            border: 1px solid rgba(184, 150, 80, 0.45);
-            padding: 0.2rem 0.65rem;
+            border: 1px solid rgba(184, 150, 80, 0.4);
+            padding: 0.28rem 0.65rem;
             border-radius: 9999px;
         }
-        .campus-photo-body p {
-            font-size: 0.88rem;
-            color: var(--text-muted);
-            line-height: 1.5;
+        .btn-event-photos {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            margin-top: 2rem;
+            padding: 0.72rem 1.5rem;
+            border-radius: 0.75rem;
+            background: var(--navy-900);
+            color: white;
+            border: 1px solid var(--navy-900);
+            font-size: 0.86rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            box-shadow: 0 4px 12px rgba(13, 35, 66, 0.14);
+        }
+        .btn-event-photos:hover {
+            background: var(--navy-800);
+            border-color: var(--gold-500);
+            color: var(--gold-400);
+            transform: translateY(-1px);
         }
 
         /* Speakers Subsections & Cards */
@@ -305,7 +303,7 @@
         .speaker-group-title { font-size: 1.35rem; font-weight: 700; color: var(--navy-900); }
 
         .grid-speakers { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.5rem; }
-        .grid-posters { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1.5rem; }
+        .grid-posters { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
         .speaker-card {
             background: var(--card-bg); border-radius: 1.25rem; border: 1px solid var(--border-light);
             padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.25rem;
@@ -437,7 +435,6 @@
             font-size: 0.86rem;
             font-weight: 700;
             text-decoration: none;
-            cursor: pointer;
             transition: all 0.2s;
             box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
         }
@@ -517,13 +514,29 @@
             z-index: 100; display: none; align-items: center; justify-content: center; padding: 1rem;
         }
         .modal-card {
-            background: white; border-radius: 1.5rem; max-width: 600px; width: 100%; padding: 2rem;
+            background: white; border-radius: 1.5rem; max-width: 640px; width: 100%; padding: 2rem;
             position: relative; box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25); text-align: left;
             max-height: 90vh; overflow-y: auto;
         }
         .modal-close {
             position: absolute; top: 1.25rem; right: 1.25rem; background: #F1F5F9; border: none;
             width: 2.25rem; height: 2.25rem; border-radius: 9999px; cursor: pointer; display: flex; align-items: center; justify-content: center; font-weight: 700;
+        }
+        .modal-refs {
+            margin-top: 1.15rem;
+            padding-top: 0.9rem;
+            border-top: 1px solid var(--border-light);
+            font-size: 0.84rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+        }
+        .modal-refs strong {
+            display: block;
+            color: var(--navy-900);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.4rem;
         }
 
         /* Responsive Mobile Styles */
@@ -533,6 +546,7 @@
             .mobile-toggle { display: block; }
             section { padding: 3.5rem 0; }
             .reg-callout-card { padding: 1.75rem 1.25rem; }
+            .venue-photos-grid, .grid-posters { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -601,7 +615,7 @@
 
                     <!-- Outer 5-Pentagon -->
                     <polygon points="110,22 162,60 142,120 78,120 58,60" stroke="#b89650" stroke-width="2.2" fill="rgba(184, 150, 80, 0.1)"/>
-                    
+
                     <!-- Inner Spokes -->
                     <line x1="110" y1="22" x2="110" y2="48" stroke="#b89650" stroke-width="1.8"/>
                     <line x1="162" y1="60" x2="136" y2="67" stroke="#b89650" stroke-width="1.8"/>
@@ -755,53 +769,54 @@
                 </div>
             </div>
 
-            <!-- Venue & Host City Photo Slots -->
-            <div class="campus-showcase">
+            <!-- ==================== CAMPUS & HOST CITY PHOTOS ==================== -->
+            <div class="venue-photos-wrap">
                 <span class="section-tag">Venue &amp; Host City</span>
-                <h3 class="section-title font-serif" style="font-size: 1.75rem;">GTIIT South Campus &amp; Shantou</h3>
+                <h3 class="font-serif" style="font-size: 1.65rem; color: var(--navy-900); margin-top: 0.25rem;">GTIIT South Campus &amp; Shantou</h3>
 
-                <div class="campus-photo-grid">
-                    <!-- Photo 1: GTIIT South Campus -->
-                    <div class="campus-photo-card" onclick="openPhotoModal('gtiit-campus.jpg', 'GTIIT South Campus', 'Administration Building &amp; Education Complex courtyard, Shantou')">
-                        <div class="campus-photo-frame">
+                <div class="venue-photos-grid">
+                    <!-- Photo 1: gtiit-campus.jpg -->
+                    <div class="photo-card" onclick="openPhotoModal('gtiit-campus.jpg', 'GTIIT South Campus', 'Guangdong Technion – Israel Institute of Technology, South Campus (Administration &amp; Education Complex courtyard, Shantou).')">
+                        <div class="photo-frame">
                             <img src="gtiit-campus.jpg" alt="GTIIT South Campus" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="campus-photo-fallback">
-                                <span class="fallback-title">GTIIT South Campus</span>
-                                <span class="fallback-file">gtiit-campus.jpg</span>
+                            <div class="photo-fallback">
+                                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                                <strong style="color: #D4AF37;">gtiit-campus.jpg</strong>
+                                <span style="font-size: 0.8rem; color: #94A3B8;">GTIIT South Campus, Shantou</span>
                             </div>
                         </div>
-                        <div class="campus-photo-body">
-                            <div class="campus-photo-head">
-                                <h3>GTIIT South Campus</h3>
-                                <span class="gold-pill">Host Campus</span>
+                        <div class="photo-caption">
+                            <div>
+                                <h4>GTIIT South Campus</h4>
+                                <p>Venue: Administration &amp; Education Complex courtyard, Shantou</p>
                             </div>
-                            <p>Administration Building &amp; Education Complex courtyard, Shantou</p>
+                            <span class="photo-tag">Host Campus</span>
                         </div>
                     </div>
 
-                    <!-- Photo 2: Shantou Waterfront -->
-                    <div class="campus-photo-card" onclick="openPhotoModal('shantou-waterfront.jpg', 'Shantou Waterfront', 'Traditional seaside pavilion and coastal skyline')">
-                        <div class="campus-photo-frame">
+                    <!-- Photo 2: shantou-waterfront.jpg -->
+                    <div class="photo-card" onclick="openPhotoModal('shantou-waterfront.jpg', 'Shantou Waterfront', 'Coastal skyline and traditional seaside pavilion overlooking Shantou Bay, Guangdong, China.')">
+                        <div class="photo-frame">
                             <img src="shantou-waterfront.jpg" alt="Shantou Waterfront" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="campus-photo-fallback">
-                                <span class="fallback-title">Shantou Waterfront</span>
-                                <span class="fallback-file">shantou-waterfront.jpg</span>
+                            <div class="photo-fallback">
+                                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                                <strong style="color: #D4AF37;">shantou-waterfront.jpg</strong>
+                                <span style="font-size: 0.8rem; color: #94A3B8;">Shantou Waterfront, Guangdong</span>
                             </div>
                         </div>
-                        <div class="campus-photo-body">
-                            <div class="campus-photo-head">
-                                <h3>Shantou Waterfront</h3>
-                                <span class="gold-pill">Host City</span>
+                        <div class="photo-caption">
+                            <div>
+                                <h4>Shantou Waterfront</h4>
+                                <p>Host City: Traditional seaside pavilion and coastal skyline</p>
                             </div>
-                            <p>Traditional seaside pavilion and coastal skyline</p>
+                            <span class="photo-tag">Host City</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- Event & Speaker Photos Placeholder Button -->
-                <div class="schedule-actions">
-                    <button type="button" class="btn-pdf-download" onclick="openEventPhotosModal()">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8c7344" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                <div>
+                    <button type="button" class="btn-event-photos" onclick="openEventPhotosModal()">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
                         Event &amp; Speaker Photos
                     </button>
                 </div>
@@ -928,10 +943,11 @@
                                 <div>
                                     <div class="speaker-name">Anwita BHOWMIK</div>
                                     <div class="speaker-affil">Remote via Zoom</div>
+                                    <div class="speaker-coauthor">Joint work with B. De Bruyn, S. Goryainov &amp; V. V. Kabanov</div>
                                 </div>
                             </div>
                             <div class="speaker-talk-preview">
-                                “Contributed Talk (TBA)”
+                                “Symplectic graphs over finite rings with a unique nonzero proper ideal, and their relations with affine designs”
                             </div>
                         </div>
                         <button class="btn-modal" onclick="openSpeaker('bhowmik')">View Abstract</button>
@@ -982,7 +998,7 @@
                 </div>
             </div>
 
-            <!-- SUBSECTION 4: POSTERS -->
+            <!-- SUBSECTION 4: POSTERS (4 Confirmed Posters in 2x2 Grid) -->
             <div class="speaker-group">
                 <div class="speaker-group-header">
                     <span class="speaker-group-badge">Posters</span>
@@ -997,10 +1013,11 @@
                                 <div>
                                     <div class="speaker-name">Josefina BARRIONUEVO</div>
                                     <div class="speaker-affil">GTIIT / UNC</div>
+                                    <div class="speaker-coauthor">Joint work with Paulo Tirao and Sonia Vera</div>
                                 </div>
                             </div>
                             <div class="speaker-talk-preview">
-                                “Graphs associated to symplectic Lie algebras over finite fields”
+                                “Nilpotent Quasi-Frobenius Lie Algebras over Finite Fields via Graphs”
                             </div>
                         </div>
                         <button class="btn-modal" onclick="openSpeaker('barrionuevo')">View Abstract</button>
@@ -1014,10 +1031,11 @@
                                 <div>
                                     <div class="speaker-name">Paula CHIAPAROLI</div>
                                     <div class="speaker-affil">UNC</div>
+                                    <div class="speaker-coauthor">Joint work with Ricardo Podestá</div>
                                 </div>
                             </div>
                             <div class="speaker-talk-preview">
-                                “Di-Cayley graphs”
+                                “Spectral properties of bi/di-Cayley graphs”
                             </div>
                         </div>
                         <button class="btn-modal" onclick="openSpeaker('chiaparoli')">View Abstract</button>
@@ -1266,8 +1284,8 @@
                     <div class="schedule-row">
                         <div class="time-badge">16:00 – 16:30</div>
                         <div style="flex: 1;">
-                            <div class="event-title"><span class="type-pill">Talk 3</span> Contributed Talk (TBA)</div>
-                            <div class="event-speaker">Anwita Bhowmik (Remote via Zoom)</div>
+                            <div class="event-title"><span class="type-pill">Talk 3</span> Symplectic graphs over finite rings with a unique nonzero proper ideal, and their relations with affine designs</div>
+                            <div class="event-speaker">Anwita Bhowmik (Remote via Zoom) &bull; Joint work with B. De Bruyn, S. Goryainov &amp; V. V. Kabanov</div>
                             <div style="margin-top: 0.45rem;">
                                 <button class="btn-modal" style="width: auto; padding: 0.35rem 0.85rem; font-size: 0.78rem;" onclick="openSpeaker('bhowmik')">View Abstract</button>
                             </div>
@@ -1346,7 +1364,7 @@
                     <span class="section-tag">Venue &amp; Hospitality</span>
                     <h2 class="section-title font-serif" style="font-size: 1.75rem;">GTIIT South Campus</h2>
                     <div class="gold-divider" style="margin-left: 0;"></div>
-                    
+
                     <div class="room-highlight">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8c7344" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
                         <span>Room E2-211, South Campus</span>
@@ -1441,7 +1459,11 @@
                 name: "Nikita KALININ",
                 affil: "GTIIT • Based on joint work with Yining Hu",
                 title: "Decoding Continued Fractions: Automata, Algebraicity, and Transcendence",
-                text: "Christol's theorem establishes a remarkable connection between algebra and theoretical computer science: a formal power series over a finite field is algebraic if and only if its coefficient sequence is automatic. This raises a natural question: does a similar relationship hold for continued fraction expansions?<br><br>We will discuss the historical development of this problem, from the pioneering work of Baum and Sweet in the 1970s to the question posed by Mendès France and its subsequent negative resolution by Mkaouar.<br><br>We will then show that, in the setting of algebraically independent partial quotients, algebraicity implies automaticity. Furthermore, combining classical identities for Hankel determinants with the theory of automatic sequences, we establish necessary conditions on the distribution of partial quotients. These conditions yield explicit examples demonstrating that automaticity alone is not sufficient for algebraicity.<br><br>The talk will emphasize the interplay between number theory, combinatorics, and automata theory.<br><br><em>Based on joint work with Yining Hu.</em>"
+                text: "Christol's theorem establishes a remarkable connection between algebra and theoretical computer science: a formal power series over a finite field is algebraic if and only if its coefficient sequence is automatic. This raises a natural question: does a similar relationship hold for continued fraction expansions?<br><br>" +
+                      "We will discuss the historical development of this problem, from the pioneering work of Baum and Sweet in the 1970s to the question posed by Mendès France and its subsequent negative resolution by Mkaouar.<br><br>" +
+                      "We will then show that, in the setting of algebraically independent partial quotients, algebraicity implies automaticity. Furthermore, combining classical identities for Hankel determinants with the theory of automatic sequences, we establish necessary conditions on the distribution of partial quotients. These conditions yield explicit examples demonstrating that automaticity alone is not sufficient for algebraicity.<br><br>" +
+                      "The talk will emphasize the interplay between number theory, combinatorics, and automata theory.<br><br>" +
+                      "<em>Based on joint work with Yining Hu.</em>"
             },
             zottor: {
                 category: "Talk 1 • Friday, Dec 18 (16:30 – 17:00)",
@@ -1468,9 +1490,15 @@
             bhowmik: {
                 category: "Talk 3 • Saturday, Dec 19 (16:00 – 16:30)",
                 name: "Anwita BHOWMIK",
-                affil: "Remote via Zoom",
-                title: "Contributed Talk (TBA)",
-                text: "Contributed talk delivered remotely via Zoom. Abstract TBA."
+                affil: "Remote via Zoom • Joint work with B. De Bruyn, S. Goryainov & V. V. Kabanov",
+                title: "Symplectic graphs over finite rings with a unique nonzero proper ideal, and their relations with affine designs",
+                text: "In [1], Bhowmik and Goryainov observed that divisible design graphs from symplectic forms over commutative finite rings with a unique non-trivial ideal have the same parameters as those arising from certain instances of Kabanov's affine-design construction [2]. We show that the symplectic graphs are a special case of Kabanov's construction, and that only two coefficient rings occur: &#x1D53D;<sub><em>q</em></sub>[&varepsilon;]/(&varepsilon;<sup>2</sup>) and GR(<em>p</em><sup>2</sup>, <em>f</em>). The two resulting graphs have identical parameters but are non-isomorphic, since only the first has an independent transversal of the canonical partition.<br><br>" +
+                      "<em>This talk is based on joint work with B. De Bruyn, S. Goryainov and V. V. Kabanov.</em>" +
+                      "<div class='modal-refs'>" +
+                      "<strong>References</strong>" +
+                      "<div style='margin-bottom: 0.4rem;'>[1] A. Bhowmik and S. Goryainov, <em>Divisible design graphs from symplectic graphs over rings with a unique non-trivial ideal</em>, Des. Codes Cryptogr. 94 (2026), Paper No. 62.</div>" +
+                      "<div>[2] V. V. Kabanov, <em>Construction of divisible design graphs using affine designs</em>, Discrete Math. 349 (2026), Paper No. 114717.</div>" +
+                      "</div>"
             },
             garcia: {
                 category: "Mini-Course 1 (3 Lectures) • Fri Dec 18 18:45–19:30 · Sat Dec 19 08:30–09:15 & 14:00–14:45",
@@ -1489,16 +1517,20 @@
             barrionuevo: {
                 category: "Poster Session • Saturday, Dec 19 (17:30 – 18:30)",
                 name: "Josefina BARRIONUEVO",
-                affil: "GTIIT / UNC",
-                title: "Graphs associated to symplectic Lie algebras over finite fields",
-                text: "Poster presentation investigating combinatorial and spectral properties of graphs constructed from symplectic Lie algebras over finite fields."
+                affil: "GTIIT / UNC • Joint work with Paulo Tirao and Sonia Vera",
+                title: "Nilpotent Quasi-Frobenius Lie Algebras over Finite Fields via Graphs",
+                text: "A Lie algebra is called quasi-Frobenius if it admits a nondegenerate alternating 2-cocycle. Such Lie algebras, also known as symplectic Lie algebras, have been extensively studied over fields of characteristic zero. A natural question is which nilpotency types realized in characteristic zero can also be realized over arbitrary finite fields.<br><br>" +
+                      "In this work, we present a combinatorial construction of naturally graded nilpotent Lie algebras associated with directed graphs whose edges are prolonged into filiform chains. By controlling the lengths of these chains, we prescribe both the nilpotency class and the successive dimensions of the lower central series.<br><br>" +
+                      "For suitable families of graphs, we construct explicit quasi-Frobenius structures and establish sufficient numerical conditions for the realization of prescribed nilpotency types. Our construction works uniformly over all finite fields, including those of characteristic two.<br><br>" +
+                      "As an application, we obtain lower bounds for the number of orbits of the finite symplectic group acting on the set of compatible nilpotent Lie brackets.<br><br>" +
+                      "<em>This is joint work with Paulo Tirao and Sonia Vera.</em>"
             },
             chiaparoli: {
                 category: "Poster Session • Saturday, Dec 19 (17:30 – 18:30)",
                 name: "Paula CHIAPAROLI",
-                affil: "UNC",
-                title: "Di-Cayley graphs",
-                text: "Poster presentation exploring structural and algebraic properties of di-Cayley graphs."
+                affil: "UNC • Joint work with Ricardo Podestá",
+                title: "Spectral properties of bi/di-Cayley graphs",
+                text: "Given a group <em>G</em> and subsets <em>S</em><sub>&ell;</sub>, <em>S</em><sub><em>r</em></sub>, and <em>S</em><sub><em>m</em></sub> of <em>G</em>, we consider bi-Cayley graphs <em>BX</em>(<em>G</em>; <em>S</em><sub>&ell;</sub>, <em>S</em><sub><em>r</em></sub>, <em>S</em><sub><em>m</em></sub>) and di-Cayley graphs <em>DX</em>(<em>G</em>; <em>S</em><sub>&ell;</sub>, <em>S</em><sub><em>r</em></sub>, <em>S</em><sub><em>m</em></sub>). We compute the spectrum of these graphs, in the case where <em>S</em><sub>&ell;</sub>, <em>S</em><sub><em>r</em></sub>, and <em>S</em><sub><em>m</em></sub> are normal subsets, in terms of the irreducible characters of the group <em>G</em>. Then, we focus on three families of interest, which can be viewed as products of Cayley graphs with the graphs <em>P</em><sub>2</sub> or <em>P&#778;</em><sub>2</sub>, respectively. For these families, we compute their spectrum and energy in terms of the spectrum and energy of the associated Cayley graph, and we provide criteria for equienergeticity and isospectrality."
             },
             videla: {
                 category: "Poster Session • Saturday, Dec 19 (17:30 – 18:30)",
@@ -1566,50 +1598,28 @@
             document.getElementById('speakerModal').style.display = 'flex';
         }
 
-        // Campus & City Photo Lightbox Modal
+        // Venue Photo Lightbox Modal
         function openPhotoModal(src, title, caption) {
             document.getElementById('modalContent').innerHTML = `
                 <div style="font-size: 0.75rem; font-weight: 700; color: var(--gold-600); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.3rem;">Venue &amp; Host City</div>
                 <h3 style="font-size: 1.35rem; color: var(--navy-900); font-weight: 800; margin-bottom: 0.85rem;">${title}</h3>
-                <div style="border-radius: 1rem; overflow: hidden; border: 1px solid var(--border-light); background: var(--navy-950); margin-bottom: 1rem; max-height: 62vh; display: flex; align-items: center; justify-content: center;">
-                    <img src="${src}" alt="${title}" style="width: 100%; max-height: 62vh; object-fit: contain; display: block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-                    <div style="display: none; width: 100%; padding: 2.5rem 1.5rem; background: linear-gradient(155deg, var(--navy-950) 0%, var(--navy-900) 60%, var(--navy-700) 100%); color: #FDF8EC; text-align: center;">
-                        <div style="font-family: var(--font-serif); font-size: 1.2rem; font-weight: 700; color: #D4AF37; margin-bottom: 0.45rem;">${title}</div>
-                        <div style="font-family: monospace; font-size: 0.82rem; color: #CBD5E1; margin-bottom: 0.5rem;">${src}</div>
-                        <div style="font-size: 0.82rem; color: #94A3B8;">${caption}</div>
-                    </div>
+                <div style="border-radius: 1rem; overflow: hidden; border: 1px solid var(--border-light); background: var(--navy-950); margin-bottom: 0.9rem;">
+                    <img src="${src}" alt="${title}" style="width: 100%; max-height: 62vh; object-fit: cover; display: block;">
                 </div>
-                <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;">
-                    <span style="font-size: 0.84rem; color: var(--text-muted);">${caption}</span>
-                    <a href="${src}" target="_blank" rel="noopener noreferrer" class="btn-modal" style="width: auto; padding: 0.55rem 1rem;">
-                        Open Full Image ↗
-                    </a>
-                </div>
+                <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.6;">${caption}</p>
             `;
             document.getElementById('speakerModal').style.display = 'flex';
         }
 
-        // Event & Speaker Photos Placeholder Modal
+        // Event & Speaker Photos Modal (Placeholder for post-event gallery)
         function openEventPhotosModal() {
             document.getElementById('modalContent').innerHTML = `
-                <div style="font-size: 0.75rem; font-weight: 700; color: var(--gold-600); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.3rem;">FFAWS'26 Photo Gallery</div>
-                <h3 style="font-size: 1.35rem; color: var(--navy-900); font-weight: 800; margin-bottom: 0.65rem;">Event &amp; Speaker Photos</h3>
-                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.25rem; line-height: 1.6;">
-                    Photos from the workshop, plenary lectures, mini-courses, poster session, and Jazz Night will be published here right after the event (December 18–19, 2026).
-                </p>
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.85rem;">
-                    <div style="background: #F8FAFC; border: 1.5px dashed rgba(140, 115, 68, 0.55); border-radius: 0.85rem; padding: 1.25rem 0.9rem; text-align: center;">
-                        <div style="font-weight: 700; color: var(--navy-900); font-size: 0.88rem;">Group Photo</div>
-                        <div style="font-size: 0.76rem; color: var(--text-muted); margin-top: 0.25rem;">Coming soon</div>
-                    </div>
-                    <div style="background: #F8FAFC; border: 1.5px dashed rgba(140, 115, 68, 0.55); border-radius: 0.85rem; padding: 1.25rem 0.9rem; text-align: center;">
-                        <div style="font-weight: 700; color: var(--navy-900); font-size: 0.88rem;">Speakers &amp; Talks</div>
-                        <div style="font-size: 0.76rem; color: var(--text-muted); margin-top: 0.25rem;">Coming soon</div>
-                    </div>
-                    <div style="background: #F8FAFC; border: 1.5px dashed rgba(140, 115, 68, 0.55); border-radius: 0.85rem; padding: 1.25rem 0.9rem; text-align: center;">
-                        <div style="font-weight: 700; color: var(--navy-900); font-size: 0.88rem;">Posters &amp; Social</div>
-                        <div style="font-size: 0.76rem; color: var(--text-muted); margin-top: 0.25rem;">Coming soon</div>
-                    </div>
+                <div style="font-size: 0.75rem; font-weight: 700; color: var(--gold-600); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.3rem;">Photo Gallery</div>
+                <h3 style="font-size: 1.35rem; color: var(--navy-900); font-weight: 800; margin-bottom: 0.75rem;">Event &amp; Speaker Photos</h3>
+                <div style="background: #F8FAFC; border: 1px dashed var(--gold-500); border-radius: 1rem; padding: 1.75rem 1.25rem; text-align: center; color: var(--text-muted);">
+                    <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#8c7344" stroke-width="1.8" style="margin-bottom: 0.65rem;"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    <div style="font-weight: 700; color: var(--navy-900); margin-bottom: 0.35rem;">Coming Soon — December 18–19, 2026</div>
+                    <p style="font-size: 0.88rem; line-height: 1.6;">Group photos, plenary lectures, contributed talks, mini-courses, poster session, and Jazz Night highlights will be published here right after the workshop.</p>
                 </div>
             `;
             document.getElementById('speakerModal').style.display = 'flex';
